@@ -296,6 +296,51 @@ a.theme:hover h3,a.theme:focus-visible h3{text-decoration-color:currentColor}
 .article__end{display:flex;flex-direction:column;gap:.8rem;margin-top:1.5rem;padding-top:1.2rem;border-top:3px solid var(--accent)}
 .share{font:400 .9rem/1.5 var(--mono)}
 .media__more{font-weight:600}
+.hero__fig{margin:0}
+.hero__fig figcaption{font:400 .82rem/1.4 var(--mono);margin-top:.6rem;opacity:.85}
+.article__sign{margin-top:.4rem}
+.quote{max-width:none;margin:1rem 0;padding:1rem 1.3rem;background:var(--green-tint);border-left:6px solid var(--green-bright)}
+.quote p{font:800 clamp(1.5rem,3vw,2.1rem)/1.15 var(--display);color:var(--green-text);text-wrap:balance}
+.artfig{margin:.6rem 0}
+.artfig img{display:block;width:100%;height:auto}
+.artfig figcaption,.flow figcaption{font:400 .85rem/1.45 var(--mono);color:var(--ink-soft);margin-top:.55rem}
+.cards{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:.8rem;margin-block:.6rem}
+.card{grid-column:span 2}
+.cards--5 .card:nth-last-child(-n+2){grid-column:span 3}
+@media(max-width:620px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.card,.cards--5 .card:nth-last-child(-n+2){grid-column:span 1}.cards--5 .card:last-child{grid-column:span 2}}
+.card{background:var(--green-tint);color:var(--green-deep);padding:1rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.35rem}
+.card__n{font:800 clamp(2.1rem,4vw,2.7rem)/1 var(--display);white-space:nowrap}
+.card__n span{opacity:.45}
+.card__t{font-size:.93rem;line-height:1.4}
+.card__s{font:400 .72rem/1.3 var(--mono);opacity:.8;margin-top:auto}
+.flow{margin:.4rem 0 .8rem}
+.flow__panels{display:grid;align-items:start;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:.8rem}
+.flow__panel{padding:1rem;display:flex;flex-direction:column;gap:.7rem}
+.flow__panel--now{background:#E6E3D8}
+.flow__panel--loop{background:var(--green-deep);color:var(--white)}
+.flow__title{font:500 .8rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.flow__cols{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+.flow__chain{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:1.4rem}
+.flow__chain .node{position:relative}
+.flow__chain .node:not(:last-child)::after{content:"↓";position:absolute;left:50%;bottom:-1.35rem;transform:translateX(-50%);font-weight:700;line-height:1.2}
+.node{background:var(--white);color:var(--ink);padding:.55rem .65rem;font-weight:600;font-size:.9rem;line-height:1.25;text-align:center}
+.node small{display:block;font-weight:400;font-size:.76rem;color:var(--ink-soft);margin-top:.15rem}
+.node--in{background:transparent;border:1.5px dashed var(--ink-soft)}
+.node--leak{background:#F1D9C6}
+.node--sea{background:#BBDDE6;color:#00434E;padding:.8rem;position:relative;margin-top:.9rem}
+.node--sea::before{content:"↓";position:absolute;left:25%;top:-1.45rem;transform:translateX(-50%);font-weight:700;color:var(--ink)}
+.node--calm::before{left:50%;color:var(--green-tint)}
+.node--key{background:var(--green-tint);color:var(--green-deep)}
+.flow__panel--loop .node{color:var(--ink)}
+.flow__panel--loop .flow__chain .node:not(:last-child)::after{color:var(--green-tint)}
+.node--calm{background:transparent;color:var(--taivas)!important;border:1.5px dashed var(--taivas);font-weight:500}
+.postnav{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:.8rem}
+.postnav a{display:block;padding:.8rem 1rem;background:var(--green-tint);color:var(--green-deep);text-decoration:none;font-weight:600;line-height:1.3}
+.postnav a span{display:block;font:500 .72rem/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase;margin-bottom:.2rem}
+.postnav__next{text-align:right}
+.copy{font:inherit;font-size:.85rem;margin-left:.4rem;padding:.25rem .7rem;border:1.5px solid var(--accent);background:transparent;color:var(--accent);cursor:pointer;border-radius:999px}
+.copy:hover{background:var(--accent);color:var(--white)}
+
 @media(max-width:620px){
   .table--status{overflow:visible}
   .table--status table,.table--status tbody,.table--status tr,.table--status th,.table--status td{display:block}
@@ -329,7 +374,7 @@ a.theme:hover h3,a.theme:focus-visible h3{text-decoration-color:currentColor}
       <a href="#politiikka" data-view="politiikka">Politiikka</a>
       <a href="#tutkimus" data-view="tutkimus">Tutkimus</a>
       <a href="#hevoset" data-view="hevoset">Hevoset</a>
-      <a href="#blogi" data-view="blogi">Blogi</a>
+      <a href="blogi/">Blogi</a>
       <a class="nav__cta" href="#mukaan" data-view="etusivu" data-anchor="mukaan">Tule mukaan</a>
       <span class="langs"><a href="/" lang="fi" hreflang="fi" aria-current="true">FI</a><a href="/sv/" lang="sv" hreflang="sv">SV</a><a href="/en/" lang="en" hreflang="en">EN</a></span>
     </nav>
@@ -490,14 +535,16 @@ a.theme:hover h3,a.theme:focus-visible h3{text-decoration-color:currentColor}
     <div class="wrap split">
       <div class="stack">
         <h2>Blogi</h2>
-        <p><a class="textlink" href="#blogi" data-view="blogi">Kaikki kirjoitukset →</a></p>
+        <p><a class="textlink" href="blogi/">Kaikki kirjoitukset →</a></p>
       </div>
       <ul class="media">
+        <!-- BLOGINOSTO: rakenna.py päivittää tämän -->
         <li>
-          <p class="media__meta"><time datetime="2026-11-30">30.11.2026</time> · Uusin kirjoitus</p>
-          <h3><a href="#planetaariset-rajat" data-view="planetaariset-rajat">Planetaariset rajat: missä ihmiskunnan turvallinen toimintatila kulkee?</a></h3>
-          <p>Seitsemän maapallon yhdeksästä rajasta on ylitetty. Silti meillä on toivoa, jos alamme toimia heti: otsonikerros osoittaa, että suunnan voi kääntää.</p>
+          <p class="media__meta"><time datetime="2026-12-04">4.12.2026</time> · Uusin kirjoitus</p>
+          <h3><a href="blogi/ratkaisuja-lannasta/">Ratkaisuja lannasta</a></h3>
+          <p>Mitä yhteistä on Itämeren rehevöitymisellä ja antibioottiresistenssillä? Molempia voi ratkaista yhtä aikaa, ja avain löytyy yllättävästä paikasta: lantavarastosta.</p>
         </li>
+        <!-- /BLOGINOSTO -->
       </ul>
     </div>
   </section>
@@ -963,158 +1010,6 @@ a.theme:hover h3,a.theme:focus-visible h3{text-decoration-color:currentColor}
   </section>
 </div>
 
-<!-- ============ BLOGI ============ -->
-<!-- Uusi kirjoitus: kopioi <div id="view-...">-lohko, anna sille oma tunnus, lisää tunnus
-     skriptin names-listaan ja worldOf-kohtaan (blogi), ja lisää kirjoitus listaan alle sekä etusivun nostoon. -->
-<div id="view-blogi" hidden>
-
-  <section class="hero on-deep">
-    <div class="wrap hero__in">
-      <div class="stack stack--lg">
-        <p class="eyebrow">Blogi</p>
-        <h1>Tutkittua tietoa päätösten tueksi</h1>
-        <p class="lead">Kirjoitan tutkimuksesta, ympäristöstä ja politiikasta: mitä tiede tietää ja miten se näkyisi päätöksissä.</p>
-      </div>
-      <svg class="logo logo--nega hero__logo" viewBox="0 0 316.26 98.51" role="img" aria-label="Vihreät, De Gröna, The Greens"><use href="#logo-nega"/></svg>
-    </div>
-  </section>
-
-  <section class="band">
-    <div class="wrap split">
-      <h2>Kirjoitukset</h2>
-      <ul class="media">
-        <li>
-          <p class="media__meta"><time datetime="2026-11-30">30.11.2026</time> · Planetaariset rajat</p>
-          <h3><a href="#planetaariset-rajat" data-view="planetaariset-rajat">Planetaariset rajat: missä ihmiskunnan turvallinen toimintatila kulkee?</a></h3>
-          <p>Seitsemän maapallon yhdeksästä rajasta on ylitetty, ja kaikki ylitykset syvenevät yhä. Kerron, mitä planetaariset rajat ovat, missä mennään nyt ja miksi otsonikerros antaa toivoa.</p>
-        </li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="band band--tint">
-    <div class="wrap stack">
-      <h2>Seuraavaksi</h2>
-      <p class="measure">Lanta: miten sen jalostaminen kierrätyslannoitteeksi voi vähentää Itämeren rehevöitymistä ja hillitä antibioottiresistenssiä.</p>
-    </div>
-  </section>
-</div>
-
-<div id="view-planetaariset-rajat" hidden>
-
-  <section class="hero on-deep">
-    <div class="wrap hero__solo stack stack--lg">
-      <p class="eyebrow"><a href="#blogi" data-view="blogi">Blogi</a> · <time datetime="2026-11-30">30.11.2026</time></p>
-      <h1>Planetaariset rajat: missä ihmiskunnan turvallinen toimintatila kulkee?</h1>
-      <p class="byline">Johanna Muurinen · lukuaika noin 7 min</p>
-    </div>
-  </section>
-
-  <section class="band">
-    <div class="wrap">
-      <article class="article">
-        <p class="article__lead">Kun perehdyin planetaarisiin rajoihin luentoa valmistellessani, säikähdin itsekin. Olen tutkija ja tiesin, että tilanne on huono, mutta tiesin sen vain otsikkotasolla. Kun kävin läpi uusimmat tutkimukset, ymmärsin, kuinka huono se oikeasti on: seitsemän maapallon yhdeksästä rajasta on ylitetty, ja kaikki ylitykset syvenevät yhä.</p>
-        <p>Silti meillä on toivoa, jos alamme toimia heti. Tiede ei kerro vain sitä, missä ihmiskunnan turvallisen toimintatilan rajat kulkevat. Se kertoo myös sen, miten pääsemme takaisin rajojen sisäpuolelle.</p>
-        <p>Tässä kirjoituksessa kerron, mitä planetaariset rajat ovat ja missä mennään nyt.</p>
-
-        <h2>Mitä planetaariset rajat ovat?</h2>
-        <p>Planetaariset rajat ovat yhdeksän maapallon prosessia, jotka pitävät kotiplaneettamme vakaana.</p>
-        <p>Rajoja seurataan 13 mittarilla. Ne kertovat, kuinka paljon painetta ihmiskunta aiheuttaa kullekin prosessille. Mittareita ovat esimerkiksi ilmakehän hiilidioksidipitoisuus, lannoitteina käytetyn typen ja fosforin määrä sekä metsien pinta-ala.</p>
-        <p>Rajojen sisällä on ihmiskunnan turvallinen toimintatila. Siellä maapallon olot pysyvät samankaltaisina kuin viimeisten noin 10 000 vuoden aikana, jolloin sivilisaatiomme kehittyi. Tiedämme, että näissä oloissa voimme viljellä peltojamme ja rakentaa yhteiskuntiamme turvallisesti.</p>
-        <p>Rajat on asetettu varovaisuusperiaatteella. Ne kulkevat turvallisen matkan päässä kynnysarvoista, joiden ylityttyä muutokset voivat olla laajoja ja pysyviä. Siksi ylitetty raja ei vielä tarkoita romahdusta. Se tarkoittaa, että romahduksen riski kasvaa.</p>
-        <p>Rajojen ulkopuolella emme tarkalleen tiedä, mitä tapahtuu. Mutta sen tiedämme, että ensin vaarantuu toimintamme. Kun kuivuus ja rankkasateet lisääntyvät, ruoantuotanto vaikeutuu. Lopulta vaarassa on henkemme: kuivuus voi johtaa nälänhätään, luontokato voi tuoda uusia tauteja ja äärisäät vievät ihmishenkiä.</p>
-
-        <h2>Ylitettyjen rajojen määrä on noussut kolmesta seitsemään</h2>
-        <p>Ruotsalainen Johan Rockström esitteli planetaaristen rajojen viitekehyksen kollegoineen vuonna 2009. Sen jälkeen käsitys rajoista on tarkentunut, kun mittarit ovat parantuneet. Aluksi rajoista pystyttiin arvioimaan seitsemän, vuodesta 2023 alkaen kaikki yhdeksän. Samalla ylitettyjen rajojen määrä on kasvanut.</p>
-        <div class="table">
-          <table>
-            <thead><tr><th scope="col">Vuosi</th><th scope="col">Arvio</th><th scope="col">Ylitettyjä rajoja</th></tr></thead>
-            <tbody>
-              <tr><td data-label="Vuosi">2025</td><td data-label="Arvio">Planetary Health Check: merten happamoituminen ylittyi</td><td data-label="Ylitettyjä rajoja" class="num">7 / 9</td></tr>
-              <tr><td data-label="Vuosi">2023</td><td data-label="Arvio">Richardson ym., <i>Science Advances</i>: kaikki rajat arvioitiin ensimmäistä kertaa</td><td data-label="Ylitettyjä rajoja" class="num">6 / 9</td></tr>
-              <tr><td data-label="Vuosi">2015</td><td data-label="Arvio">Steffen ym., <i>Science</i>: mittarit tarkentuivat</td><td data-label="Ylitettyjä rajoja" class="num">4 / 9</td></tr>
-              <tr><td data-label="Vuosi">2009</td><td data-label="Arvio">Rockström ym., <i>Nature</i>: viitekehys julkaistiin</td><td data-label="Ylitettyjä rajoja" class="num">3 / 7 arvioidusta</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p>Vuodesta 2024 alkaen Potsdamin ilmastotutkimuslaitoksen PIK:n tutkijat ovat julkaisseet tilannekatsauksen joka vuosi. Planetary Health Check on kuin maapallon terveystarkastus: verikoe, joka kertoo, mitkä arvot ovat viitealueen ulkopuolella.</p>
-
-        <h2>Tilanne 2026: neljä rajaa korkean riskin alueella</h2>
-        <p>Syyskuussa 2026 julkaistun Planetary Health Checkin mukaan seitsemän rajaa yhdeksästä on ylitetty. Kaikkien ylitettyjen rajojen mittarit liikkuvat yhä väärään suuntaan, ja ylitykset ovat suurimmat koskaan mitatut.</p>
-        <p>Raportti käyttää liikennevaloja. Vihreä on turvallinen toimintatila, keltainen kasvavan riskin alue ja punainen korkean riskin alue.</p>
-        <div class="table table--status">
-          <table>
-            <thead><tr><th scope="col">Raja</th><th scope="col">Tila 2026</th><th scope="col">Mittari ja seuraukset</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">Ilmastonmuutos</th><td data-label="Tila 2026"><span class="lv lv--red">Korkea riski</span></td><td data-label="Mittari ja seuraukset">Hiilidioksidia 426 ppm, raja 350 ppm. Helleaallot, kuivuus ja rankkasateet yleistyvät</td></tr>
-              <tr><th scope="row">Luonnon monimuotoisuus (biosfäärin eheys)</th><td data-label="Tila 2026"><span class="lv lv--red">Korkea riski</span></td><td data-label="Mittari ja seuraukset">Lajeja kuolee sukupuuttoon yli kymmenen kertaa rajaa nopeammin. Esimerkiksi pölyttäjien katoaminen heikentää satoja</td></tr>
-              <tr><th scope="row">Typen ja fosforin kierrot</th><td data-label="Tila 2026"><span class="lv lv--red">Korkea riski</span></td><td data-label="Mittari ja seuraukset">Typpeä käytetään yli kaksinkertaisesti ja fosforia noin kolminkertaisesti rajaan nähden. Ylimäärä rehevöittää vesistöjä, kuten Itämerta</td></tr>
-              <tr><th scope="row">Uudet aineet ja elämänmuodot</th><td data-label="Tila 2026"><span class="lv lv--red">Korkea riski</span></td><td data-label="Mittari ja seuraukset">Uusia aineita, kuten muoveja, päätyy ympäristöön nopeammin kuin niiden turvallisuutta ehditään arvioida. Mikromuovia on löydetty jo ihmisen verestä</td></tr>
-              <tr><th scope="row">Maankäytön muutokset</th><td data-label="Tila 2026"><span class="lv lv--amber">Kasvava riski</span></td><td data-label="Mittari ja seuraukset">Metsää on jäljellä noin 59&nbsp;%, planetaarinen raja on 75&nbsp;%. Metsäkato vapauttaa hiiltä ja vie lajeilta elinympäristöt</td></tr>
-              <tr><th scope="row">Makean veden kierto</th><td data-label="Tila 2026"><span class="lv lv--amber">Kasvava riski</span></td><td data-label="Mittari ja seuraukset">Jokien virtaamat ja maaperän kosteus poikkeavat yhä laajemmin esiteollisesta ajasta. Kuivuus ja tulvat yleistyvät</td></tr>
-              <tr><th scope="row">Merten happamoituminen</th><td data-label="Tila 2026"><span class="lv lv--amber">Kasvava riski</span></td><td data-label="Mittari ja seuraukset">Ylittyi vuonna 2025. Happamoituminen haittaa eliöitä, joiden kuori tai tukiranka on kalkkia, kuten koralleja, simpukoita ja osaa planktonista</td></tr>
-              <tr><th scope="row">Yläilmakehän otsonikato</th><td data-label="Tila 2026"><span class="lv lv--green">Turvallinen</span></td><td data-label="Mittari ja seuraukset">Otsonikerros suojaa UV-säteilyltä ja toipuu Montrealin pöytäkirjan ansiosta</td></tr>
-              <tr><th scope="row">Ilmakehän pienhiukkaset</th><td data-label="Tila 2026"><span class="lv lv--green">Turvallinen</span></td><td data-label="Mittari ja seuraukset">Maailmanlaajuisesti rajoissa, mutta alueellisesti ylittyy esimerkiksi Etelä-Aasiassa. Pienhiukkaset lyhentävät elinikää</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p>Otsonikerroksen planetaarinen raja on hyvä muistutus: kun tiede kertoo ongelmasta ja päättäjät toimivat, toimintamme on mahdollista palauttaa rajojen sisälle.</p>
-        <p>Rajojen lista ei myöskään ole lopullinen. <i>Science</i>-lehdessä marraskuussa 2026 julkaistu tutkimus ehdottaa, että myös kryosfääri eli jäätiköt, merijää, lumipeite ja ikirouta lisättäisiin omaksi rajakseen. Tutkijoiden mukaan sekin raja olisi jo turvallisen toimintatilan ulkopuolella. Sulava jää heijastaa vähemmän auringonvaloa ja sulava ikirouta vapauttaa kasvihuonekaasuja, mikä kiihdyttää ilmaston lämpenemistä.</p>
-
-        <h2>Rajat kytkeytyvät toisiinsa, ja ruoantuotanto kuormittaa montaa kerralla</h2>
-        <p>Ylittyneet rajat eivät ole yhdeksän erillistä ongelmaa. Hiilidioksidipäästöt lämmittävät ilmastoa ja happamoittavat meriä. Metsäkato heikentää luonnon monimuotoisuutta, muuttaa makean veden kiertoa ja vapauttaa hiiltä. Kun yksi raja ylittyy, se painaa muitakin mittareita punaiselle.</p>
-        <p>Ruoantuotanto on tästä selkein esimerkki. Maatalous on pääasiallinen syy luonnon monimuotoisuuden heikkenemiseen sekä typen ja fosforin kiertojen ylitykseen. Lisäksi se vaikuttaa ilmastoon, maankäyttöön ja makean veden kiertoon.</p>
-        <p>Suomessa typen ja fosforin ylitys näkyy Itämeressä. Pelloilta huuhtoutuvat ravinteet rehevöittävät merta, ja rehevöityminen on Itämeren suurimpia ongelmia.</p>
-        <p>Kytkeytyneisyys on myös mahdollisuus. Yksi hyvä ratkaisu voi keventää montaa rajaa kerralla. Toisaalta ratkaisu yhteen rajaan voi kuormittaa toista, joten vaikutukset pitää tutkia kokonaisuutena. Esimerkiksi ravinteiden kierrätys voi auttaa sekä ilmastoa että Itämerta, kunhan sen riskit tunnetaan. Palaan tähän seuraavassa kirjoituksessani.</p>
-
-        <h2>Mitä rajat eivät kerro: millainen on hyvä talousjärjestelmä?</h2>
-        <p>Planetaariset rajat kuvaavat maapallon biofyysisiä järjestelmiä, eivät yhteiskuntia tai ihmisten hyvinvointia. Ne eivät kerro, kuka kuluttaa luonnonvaroja ja kuka kärsii ympäristömuutoksista eniten. Siksi tutkijat ovat alkaneet puhua turvallisten rajojen lisäksi myös oikeudenmukaisista rajoista.</p>
-        <p>Viitekehyksen ulkopuolelle jäävät myös talouden ja politiikan peruskysymykset, kuten bruttokansantuote, työllisyys, tulonjako ja lainsäädäntö. Rajat asettavat reunaehdot, mutta eivät määrittele talousjärjestelmää.</p>
-        <p>Taloustieteilijä Kate Raworth yhdisti molemmat donitsiksi. Donitsin ulkoreuna on ekologinen katto eli planetaariset rajat. Sisäreuna on sosiaalinen perusta: ruoka, terveys, koulutus, toimeentulo ja muut hyvän elämän edellytykset. Hyvä elämä on näiden reunojen välissä.</p>
-        <p>Raworth ja Andrew Fanning arvioivat <i>Nature</i>-lehdessä vuonna 2025, että maailma on samaan aikaan kummankin reunan väärällä puolella. Osa kuluttaa yli katon, ja osa jää perustan alle.</p>
-        <p>Donitsi ei kiellä kulutusta eikä talouskasvua. Kenenkään ei pidä pudota perustan alle, mutta kasvun pitää mahtua planeetan rajoihin. Se on mahdollista, kun kasvu syntyy puhtaista ratkaisuista eikä luonnon kuluttamisesta.</p>
-
-        <h2>Tieteestä päätöksiin</h2>
-        <p>Tiede kertoo, missä rajat kulkevat ja miten niihin mahdutaan. Tutkimuksella ratkaisuja on löydetty paljon, mutta nyt pullonkaula tuntuu olevan päätöksenteossa. Rajat ovat pelilauta, mutta pelin säännöt tehdään politiikassa ja nykyiset säännöt eivät sovi tälle pelilaudalle.</p>
-        <p>Yksi syy on, että hinnat eivät kerro todellisia kustannuksia, eli planetaarisille rajoille aiheuttamaamme painetta. Päästöt, rehevöityminen ja luontokato eivät näy hintalapussa, joten eniten rajoja kuormittava tuote voi olla halvin. Lisäksi verovaroilla tuetaan toimintaa, joka aiheuttaa painetta rajoille.</p>
-        <p>Näihin voidaan vaikuttaa poliittisilla päätöksillä:</p>
-        <ul class="article__list">
-          <li>Luontohaitoille hinta esimerkiksi ympäristöverojen ja päästökaupan avulla.</li>
-          <li>Ympäristölle haitalliset tuet puretaan, kuten YK:n luontosopimus edellyttää.</li>
-          <li>Pienituloisten arki turvataan, jotta kukaan ei putoa sosiaalisen perustan alle.</li>
-        </ul>
-        <p>Suomalaiset ovat tähän valmiita. WWF:n teettämässä kyselyssä 56&nbsp;% suomalaisista kannatti luonnonvarojen käytön haittojen hinnoittelua, vaikka arki kallistuisi.</p>
-        <p>Otsonikerros osoittaa, että suunnan voi kääntää. Siksi lähdin ehdolle eduskuntaan: haluan viedä tutkitun tiedon sinne, missä päätökset tehdään, jotta tulevien sukupolvien ei tarvitsisi maksaa meidän virheistämme.</p>
-        <p>Mitä me voimme tehdä täällä Suomessa? Siitä kerron seuraavissa blogikirjoituksissani. Ensimmäisenä vuorossa on lanta: miten sen jalostaminen kierrätyslannoitteeksi voi vähentää Itämeren rehevöitymistä ja hillitä antibioottiresistenssiä.</p>
-
-        <h2 class="article__sources-title">Lähteet</h2>
-        <ul class="sources">
-          <li>Rockström ym. 2009. A safe operating space for humanity. <i>Nature</i> 461, 472–475. <a href="https://doi.org/10.1038/461472a" target="_blank" rel="noopener">doi.org/10.1038/461472a</a></li>
-          <li>Steffen ym. 2015. Planetary boundaries: Guiding human development on a changing planet. <i>Science</i> 347, 1259855. <a href="https://doi.org/10.1126/science.1259855" target="_blank" rel="noopener">doi.org/10.1126/science.1259855</a></li>
-          <li>Richardson ym. 2023. Earth beyond six of nine planetary boundaries. <i>Science Advances</i> 9, eadh2458. <a href="https://doi.org/10.1126/sciadv.adh2458" target="_blank" rel="noopener">doi.org/10.1126/sciadv.adh2458</a></li>
-          <li>Rockström ym. 2023. Safe and just Earth system boundaries. <i>Nature</i> 619, 102–111. <a href="https://doi.org/10.1038/s41586-023-06083-8" target="_blank" rel="noopener">doi.org/10.1038/s41586-023-06083-8</a></li>
-          <li>Planetary Boundaries Science (PBScience) 2026. Planetary Health Check 2026. Potsdam Institute for Climate Impact Research. <a href="https://www.planetaryhealthcheck.org/" target="_blank" rel="noopener">planetaryhealthcheck.org</a></li>
-          <li>Su ym. 2026. The cryosphere beyond a planetary safe operating space. <i>Science</i>, eaef5636. <a href="https://www.science.org/doi/10.1126/science.aef5636" target="_blank" rel="noopener">science.org/doi/10.1126/science.aef5636</a></li>
-          <li>Fanning &amp; Raworth 2025. Doughnut of social and planetary boundaries monitors a world out of balance. <i>Nature</i> 646, 47–56. <a href="https://doi.org/10.1038/s41586-025-09385-1" target="_blank" rel="noopener">doi.org/10.1038/s41586-025-09385-1</a></li>
-          <li>WWF Suomi 23.11.2026. WWF:n kysely: yli puolet suomalaisista haluaa hinnan luontohaitoille, vaikka arki kallistuisi. <a href="https://wwf.fi/uutiset/2026/11/wwfn-kysely-yli-puolet-suomalaisista-haluaa-hinnan-luontohaitoille-vaikka-arki-kallistuisi/" target="_blank" rel="noopener">wwf.fi</a></li>
-        </ul>
-
-        <div class="article__end">
-          <p class="share">Jaa kirjoitus: <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fjohannamuurinen.fi%2Fblogi%2Fplanetaariset-rajat%2F" target="_blank" rel="noopener">Facebook</a> · <a href="https://bsky.app/intent/compose?text=Planetaariset%20rajat%3A%20miss%C3%A4%20ihmiskunnan%20turvallinen%20toimintatila%20kulkee%3F%20https%3A%2F%2Fjohannamuurinen.fi%2Fblogi%2Fplanetaariset-rajat%2F" target="_blank" rel="noopener">Bluesky</a> · <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fjohannamuurinen.fi%2Fblogi%2Fplanetaariset-rajat%2F" target="_blank" rel="noopener">LinkedIn</a></p>
-          <p><a class="textlink" href="#blogi" data-view="blogi">← Kaikki kirjoitukset</a></p>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <section class="band band--deep on-deep">
-    <div class="wrap stack">
-      <h2>Haluan viedä tutkitun tiedon sinne, missä päätökset tehdään.</h2>
-      <div class="actions"><a class="btn" href="#mukaan" data-view="etusivu" data-anchor="mukaan">Tule mukaan</a> <a class="btn btn--ghost" href="#kantani" data-view="kantani">Lue kantani</a></div>
-    </div>
-  </section>
-</div>
-
 </main>
 
 <footer class="foot">
@@ -1133,10 +1028,14 @@ a.theme:hover h3,a.theme:focus-visible h3{text-decoration-color:currentColor}
 
 <script>
 (function () {
+  // The blog has its own pages (blogi/...). Old addresses such as #blogi and #planetaariset-rajat move there.
+  var moved = { blogi: 'blogi/', 'planetaariset-rajat': 'blogi/planetaariset-rajat/' };
+  var h0 = (location.hash || '').slice(1);
+  if (moved[h0]) { location.replace(moved[h0]); return; }
   var site = document.getElementById('site');
-  var names = ['etusivu', 'politiikka', 'kantani', 'tutkimus', 'hevoset', 'blogi', 'planetaariset-rajat'];
+  var names = ['etusivu', 'politiikka', 'kantani', 'tutkimus', 'hevoset'];
   var aliases = { ratsastus: 'hevoset' };
-  var worldOf = { kantani: 'politiikka', 'planetaariset-rajat': 'blogi' };
+  var worldOf = { kantani: 'politiikka' };
   var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // Shows one page of the site and paints the header in that page's colours.

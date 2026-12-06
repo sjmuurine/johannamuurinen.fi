@@ -149,7 +149,7 @@ def build():
         <h1>{e(p['title'])}</h1>
         <p class="byline">Johanna Muurinen · lukuaika noin {p['minutes']} min</p>
       </div>
-      <figure class="hero__fig"><img class="hero__img" src="{root}{p['image']}" width="1600" height="1147" alt="{e(p.get('image_alt', ''))}"><figcaption>{e(p.get('image_caption', ''))}</figcaption></figure>
+      <figure class="hero__fig"><img class="hero__img" src="{root}{p['image']}" width="{p.get('image_width', '1600')}" height="{p.get('image_height', '1147')}" alt="{e(p.get('image_alt', ''))}"><figcaption>{e(p.get('image_caption', ''))}</figcaption></figure>
     </div>
   </section>"""
         else:

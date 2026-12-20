@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Johanna Muurinen · Vihreät · Eduskuntavaalit 2027</title>
+<meta name="claude:search" content="Esikatselu ehdokkaan kampanjasivustosta: kantasivu, jonka alussa on kaikkien kantojen perusta ja sen jälkeen kolme teemaa tehtävälauseineen, sekä etusivun kantanostot. Sivustolla on myös tutkimus-, hevos- ja blogiosiot.">
 <meta name="description" content="Johanna Muurinen on tutkija, mikrobiologian dosentti ja Vihreiden eduskuntavaaliehdokas Uudellamaalla. Koska tulevien sukupolvien ei tule maksaa meidän virheistämme.">
 <link rel="alternate" hreflang="fi" href="https://johannamuurinen.fi/">
 <link rel="alternate" hreflang="sv" href="https://johannamuurinen.fi/sv/">
@@ -356,6 +357,16 @@ a.theme:hover h3,a.theme:focus-visible h3{text-decoration-color:currentColor}
 .mission{background:var(--green-deep);color:var(--white);padding-block:clamp(3rem,7vw,5rem)}
 .mission__k{font:500 clamp(.95rem,1.4vw,1.15rem)/1 var(--mono);letter-spacing:.1em;text-transform:uppercase}
 .mission__h{font:400 clamp(2.4rem,6.4vw,5.2rem)/1.2 "Anton Soft","Barlow Semi Condensed","Arial Narrow",sans-serif;text-transform:uppercase;margin-top:1.5rem;max-width:16em;overflow-wrap:normal}
+.mission--theme{padding-block:clamp(2.2rem,5vw,3.4rem);border-top:1px solid rgba(217,234,154,.3)}
+.mission--theme .mission__h{font-size:clamp(1.9rem,4.6vw,3.6rem);margin-top:1rem}
+.themenav{display:flex;flex-wrap:wrap;gap:.5rem .6rem}
+.themenav a{font:600 .95rem/1.2 var(--body,inherit);color:var(--tint);border:2px solid var(--tint);padding:.55rem .9rem;text-decoration:none}
+.themenav a:hover,.themenav a:focus-visible{background:var(--tint);color:var(--deep)}
+.themegroups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.25rem 3rem}
+.themegroup{display:flex;flex-direction:column;gap:1.6rem}
+.themes__lead{max-width:44em;margin-bottom:.5rem}
+.band--perusta{background:var(--green-tint,#D9EA9A)}
+@media(max-width:960px){.themegroups{grid-template-columns:minmax(0,1fr)}}
 .mission__h span{color:var(--green-tint);white-space:nowrap}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
@@ -503,31 +514,41 @@ a.theme:hover h3,a.theme:focus-visible h3{text-decoration-color:currentColor}
   <section class="band band--sand">
     <div class="wrap stack stack--lg">
       <h2>Kantani</h2>
-      <div class="themes themes--six">
-        <a class="theme" href="#kantani" data-view="kantani">
-          <h3>Kilpailukykyä tutkimuksesta ja innovaatioista</h3>
-          <p>Suomen kilpailukyky syntyy siitä, että osaaminen, raaka-aineet ja data jalostetaan arvokkaiksi tuotteiksi täällä.</p>
-        </a>
-        <a class="theme" href="#kantani" data-view="kantani">
-          <h3>Luonnon monimuotoisuus suojaa myös terveyttä</h3>
-          <p>Luonnon monimuotoisuuden suojelu on myös tartuntatautien ja antibioottiresistenssin torjuntaa.</p>
-        </a>
-        <a class="theme" href="#kantani" data-view="kantani">
-          <h3>Huoltovarmuus alkaa pellolta</h3>
-          <p>Ruokaturva vahvistuu, kun maatilat tuottavat itse energiaa ja korvaavat väkilannoitteita kierrätyslannoitteilla.</p>
-        </a>
-        <a class="theme" href="#kantani" data-view="kantani">
-          <h3>Ympäristölle ja yhteiselle terveydelle haitalliset tuet</h3>
-          <p>Verorahoilla ei pidä tukea toimintaa, jonka haitat maksaa joku muu.</p>
-        </a>
-        <a class="theme" href="#kantani" data-view="kantani">
-          <h3>Julkiset palvelut ihmisiä varten, ei järjestelmiä</h3>
-          <p>Julkisen sektorin tehokkuutta pitää mitata palvelujen toimivuudella, ei henkilöstön määrällä.</p>
-        </a>
-        <a class="theme" href="#kantani" data-view="kantani">
-          <h3>Perustulo</h3>
-          <p>Perustulo sopii työelämään, jossa yhä useampi saa toimeentulonsa monesta lähteestä. Nykyinen järjestelmä passivoi ihmisiä eikä kannusta toimeliaisuuteen.</p>
-        </a>
+      <p class="lead themes__lead">Kaikki kantani lähtevät siitä, että ihmiset ovat samanarvoisia ja jokaisella on oltava samat mahdollisuudet osallistua yhteiskuntaan.</p>
+      <div class="themegroups">
+        <div class="themegroup">
+          <p class="eyebrow">Luonto, ympäristö ja ilmasto</p>
+          <a class="theme" href="#kantani" data-view="kantani" data-anchor="teema-luonto">
+            <h3>Luonnon monimuotoisuus suojaa myös terveyttämme</h3>
+            <p>Luonnon monimuotoisuuden suojelu on myös tartuntatautien ja antibioottiresistenssin torjuntaa.</p>
+          </a>
+          <a class="theme" href="#kantani" data-view="kantani" data-anchor="teema-luonto">
+            <h3>Oikeudenmukainen muutos ruokajärjestelmään</h3>
+            <p>Ruoantuotannon on muututtava kestävämmäksi, mutta laskua ei saa jättää yksin viljelijöille.</p>
+          </a>
+        </div>
+        <div class="themegroup">
+          <p class="eyebrow">Työ, toimeentulo ja oikeudenmukaisuus</p>
+          <a class="theme" href="#kantani" data-view="kantani" data-anchor="teema-tyo">
+            <h3>Kilpailukykyä tutkimuksesta ja innovaatioista</h3>
+            <p>Suomen kilpailukyky syntyy siitä, että osaaminen, raaka-aineet ja data jalostetaan arvokkaiksi tuotteiksi täällä.</p>
+          </a>
+          <a class="theme" href="#kantani" data-view="kantani" data-anchor="teema-tyo">
+            <h3>Osaajat jäävät, kun arki toimii heti</h3>
+            <p>Suomeen muuttavan pitää päästä väestötietojärjestelmään ja palvelujen piiriin mahdollisimman nopeasti.</p>
+          </a>
+        </div>
+        <div class="themegroup">
+          <p class="eyebrow">Lapset, nuoret ja koulutus</p>
+          <a class="theme" href="#kantani" data-view="kantani" data-anchor="teema-nuoret">
+            <h3>Tulevien sukupolvien ei pidä maksaa meidän virheistämme</h3>
+            <p>Elämäntapamme laskuja ei saa siirtää nuorille. Nuorten usko tulevaisuuteen palaa vasta, kun ilmastonmuutokseen ja luontokatoon tartutaan nyt, osaaminen kantaa työhön asti ja taloudellinen taakka jaetaan tasaisemmin sukupolvien kesken.</p>
+          </a>
+          <a class="theme" href="#kantani" data-view="kantani" data-anchor="teema-nuoret">
+            <h3>Pelastetaan perustutkimus</h3>
+            <p>Tutkimusrahoitusta pitää lisätä ja jakaa laajemmin, eikä rahoituksen hankkimisen riskiä saa jättää yksin tutkijoille.</p>
+          </a>
+        </div>
       </div>
       <p><a class="textlink" href="#kantani" data-view="kantani">Lue kantani perusteluineen →</a></p>
     </div>
@@ -734,9 +755,125 @@ a.theme:hover h3,a.theme:focus-visible h3{text-decoration-color:currentColor}
       <div class="stack stack--lg">
         <p class="eyebrow">Politiikka · Kantani</p>
         <h1>Mitä mieltä olen</h1>
-        <p class="lead">Ohessa kantani eri kysymyksiin. Perusteluni johdan ohjenuorastani: luonnon kantokykyä ja ihmisen sietokykyä ei saa ylittää, eikä laskuja saa jättää tuleville sukupolville.</p>
+        <p class="lead">Ohessa kantani eri kysymyksiin. Perusteluni johdan ohjenuorastani: luonnon kantokykyä ja ihmisen sietokykyä ei saa ylittää, eikä laskuja saa jättää tuleville sukupolville. Kaikkien kantojeni perusta on, että ihmiset ovat samanarvoisia. Kannat on ryhmitelty Vihreiden kolmen kärkiteeman mukaan.</p>
+        <nav class="themenav" aria-label="Teemat"><a href="#kantani" data-view="kantani" data-anchor="teema-luonto">Luonto, ympäristö ja ilmasto</a><a href="#kantani" data-view="kantani" data-anchor="teema-tyo">Työ, toimeentulo ja oikeudenmukaisuus</a><a href="#kantani" data-view="kantani" data-anchor="teema-nuoret">Lapset, nuoret ja koulutus</a></nav>
       </div>
       <svg class="logo logo--nega hero__logo" viewBox="0 0 316.26 98.51" role="img" aria-label="Vihreät, De Gröna, The Greens"><use href="#logo-nega"/></svg>
+    </div>
+  </section>
+
+  <section class="band band--perusta" id="perusta" aria-label="Kantojeni perusta">
+    <div class="wrap stack stack--lg">
+      <p class="eyebrow">Kaikkien kantojeni perusta</p>
+      <div class="stancelist">
+
+        <article class="stance">
+          <h3>Kaikki ihmiset ovat samanarvoisia</h3>
+          <div class="prose">
+            <p class="stance__claim">Jokaisen on voitava osallistua yhteiskuntaan ilman syrjintää ja pelkoa. Samanarvoisuuden pitää näkyä arjessa, ei vain paperilla.</p>
+            <p>Yhdenvertaisuus ja ihmisoikeudet ovat vihreän politiikan perusta. Niistä ei saa tinkiä silloinkaan, kun aika on vaikea. Samat mahdollisuudet eivät toteudu, jos ihmisen tausta, sukupuoli, vamma, kieli tai seksuaalinen suuntautuminen rajaa hänen mahdollisuuksiaan opiskella, tehdä työtä tai osallistua päätöksentekoon.</p>
+            <p>Tämä ajatus kulkee kaikkien kantojeni läpi. Suomeen muuttavan pitää päästä nopeasti yhteiskunnan täysivaltaiseksi jäseneksi, jokaisen nuoren pitää saada mahdollisuus löytää oma polkunsa, ja palvelujen pitää toimia myös niille, joiden ääni ei kuulu.</p>
+            <p class="stance__do"><b>Mitä ajan</b> Ajan sitä, että lakien ja budjettien vaikutukset eri vähemmistöryhmiin arvioidaan ennen päätöksiä ja että niitä, joita päätökset koskevat, kuullaan jo valmisteluvaiheessa. Syrjinnän torjuntaan pitää olla riittävät resurssit.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="mission mission--theme" id="teema-luonto" aria-label="Luonto, ympäristö ja ilmasto">
+    <div class="wrap">
+      <p class="mission__k">1 · Luonto, ympäristö ja ilmasto</p>
+      <p class="mission__h">Meillä on tehtävä. Pelastetaan luonnon <span>monimuotoisuus.</span></p>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap stack stack--lg">
+      <div class="stancelist">
+
+        <article class="stance">
+          <h3>Luonnon monimuotoisuus suojaa myös terveyttämme</h3>
+          <div class="prose">
+            <p class="stance__claim">Luonnon monimuotoisuuden suojelu on myös tartuntatautien ja antibioottiresistenssin torjuntaa.</p>
+            <p>Moni vaarallinen epidemia on saanut alkunsa ihmisen aiheuttamasta ympäristömuutoksesta. Malesiassa metsäkato ajoi 1990-luvun lopulla hedelmälepakot sikatiloille, ja niiden levittämä Nipah-virus tappoi yli sata ihmistä. Suomessa vastaava ei ole todennäköistä, mutta kun metsiä hakataan ja viheryhteyksiä katkaistaan, punkkeja levittävät kauriit ja ihmiset kohtaavat yhä useammin.</p>
+            <p>Antibioottiresistenssi on ikivanha ja luonnollinen ilmiö. Bakteerit ovat kilpailleet keskenään antibiooteilla miljardeja vuosia, ja resistenssigeenejä on kaikkialla luonnossa. Monimuotoisessa mikrobiyhteisössä resistentit bakteerit eivät pääse helposti rikastumaan. Kun monimuotoisuus köyhtyy, niille vapautuu tilaa. Siksi luonnon monimuotoisuus voi toimia puskurina antibioottiresistenssiä vastaan.</p>
+            <p class="stance__do"><b>Mitä ajan</b> Sipoossa tein <a href="https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&amp;id=2025910-26" target="_blank" rel="noopener">valtuustoaloitteen</a> luonnon monimuotoisuuden toimintaohjelmasta. Eduskunnassa ajaisin sitä, että luonnon monimuotoisuus otetaan huomioon osana tartuntatautien ja antibioottiresistenssin torjuntaa.</p>
+          </div>
+        </article>
+
+        <article class="stance">
+          <h3>Luonto ja talous eivät ole vastakkain</h3>
+          <div class="prose">
+            <p class="stance__claim">Kun luontohaitat otetaan huomioon jo suunnitteluvaiheessa, luonnon tilan parantamisesta voi tulla kasvun moottori.</p>
+            <p>Rakentamisen ja muun maankäytön luontohaittoja voi hallita järjestyksessä, jota kutsutaan lievennyshierarkiaksi. Ensin haitat vältetään. Jos se ei onnistu, niitä vähennetään ja jälkiä korjataan. Vasta viimeisenä keinona luontoa parannetaan muualla, mitä kutsutaan ekologiseksi kompensaatioksi. Kun pelisäännöt ovat selvät, yritykset tietävät etukäteen, mitä niiltä odotetaan, ja hankkeet etenevät ennakoitavasti.</p>
+            <p>Taloutemme riippuu luonnosta, ja ilmastonmuutos ja luontokato ovat myös talouskysymyksiä. Ennallistaminen eli heikentyneen luonnon palauttaminen ja ympäristön pilaantumisen ehkäisy ovat investointeja eivätkä pelkkiä kustannuksia. Suomalaiselle ympäristöosaamiselle on kysyntää maailmalla. Kun lanta jalostetaan biokaasuksi ja kierrätyslannoitteeksi, Itämereen valuu vähemmän ravinteita ja maaseudulle syntyy yrityksiä. Vihreän siirtymän ratkaisut eivät synny Helsingin keskustassa vaan siellä, missä on maataloutta ja teollisuutta, kuten muualla Uudellamaalla.</p>
+            <p>Luonto on myös suora tulonlähde. <a href="https://www.eea.europa.eu/en/analysis/publications/the-importance-of-restoring-nature-in-europe" target="_blank" rel="noopener">Euroopan ympäristökeskuksen mukaan</a> jokainen maaekosysteemien ennallistamiseen käytetty euro tuottaa 8–38 euroa hyötyjä. Suomen kansallispuistojen kävijät toivat <a href="https://www.metsa.fi/wp-content/uploads/2025/01/localeconomyimpacts_2024.pdf" target="_blank" rel="noopener">vuonna 2024</a> lähialueilleen noin 286 miljoonaa euroa ja työtä yli 2 200 henkilötyövuoden verran. Turvemaiden ennallistaminen voisi <a href="https://lehti.seamk.fi/verkkolehti/seamkin-koordinoima-vertaisarvioitu-tutkimus-selvitti-turvemaiden-ennallistamistalouden-tarpeita/" target="_blank" rel="noopener">tutkimuksen mukaan</a> työllistää yli tuhat ihmistä, ja työ menee usein paikallisille koneyrittäjille. Englannissa rakentamisen pitää vuodesta 2024 lähtien <a href="https://www.wildlifetrusts.org/sites/default/files/2025-08/Well-functioning%20BNG%20Final%20report%20eftec%20050825.pdf" target="_blank" rel="noopener">parantaa luontoa vähintään 10 prosenttia</a> enemmän kuin se heikentää, ja maanomistajat voivat myydä rakentajille luontoa parantavia hyvityksiä.</p>
+            <p>Sipoon paikallispolitiikassa olen puolustanut sitä, että rakentamista helpotetaan kaavoittamalla eikä poikkeusluvilla. Kaavassa luontoarvot voi ottaa huomioon kokonaisuutena, ja rakentajat tietävät, mitä saa tehdä.</p>
+            <p class="stance__do"><b>Mitä ajan</b> Ajan sitä, että lievennyshierarkiasta tehdään maankäytön ja lupien periaate, että ekologiselle kompensaatiolle luodaan selkeät ja luotettavat pelisäännöt ja että ennallistamista rahoitetaan investointina. Yksi keino on maankäytön muutosmaksu: kun metsää raivataan tai suota ojitetaan, haitan aiheuttaja maksaa siitä.</p>
+          </div>
+        </article>
+
+        <article class="stance">
+          <h3>Ydinvoima on osa ratkaisua</h3>
+          <div class="prose">
+            <p class="stance__claim">Ilmastonmuutoksen edessä meillä ei ole varaa jättää vähäpäästöisiä energiamuotoja käyttämättä.</p>
+            <p>Ydinvoima tuottaa sähköä tasaisesti säästä riippumatta ja täydentää tuuli- ja aurinkovoimaa. Ydinpolttoaineen hankinnan pitää silti olla kestävää. Kaivoksia ei pidä perustaa minne tahansa, eikä Talvivaaran kaltaista ympäristökatastrofia saa enää tapahtua.</p>
+            <p>Pienydinvoimalaitokset eli SMR-laitokset (Small Modular Reactor) ovat mielestäni hyvä idea. Niihin pätevät kuitenkin samat säännöt kuin muuhunkin rakentamiseen ja maankäyttöön: luontohaitat otetaan huomioon jo suunnitteluvaiheessa, ja sijoituspaikasta päätetään kaavoittamalla eikä poikkeusluvilla.</p>
+            <p class="stance__do"><b>Mitä ajan</b> Ajan sitä, että ydinvoima, myös pienydinvoimalaitokset, ymmärretään osana vähäpäästöistä energiajärjestelmää, että SMR-laitosten sijoittamiseen sovelletaan samoja maankäytön ja luonnon huomioimisen sääntöjä kuin muuhun rakentamiseen ja että kaivostoiminnalle asetetaan tiukat ympäristöehdot.</p>
+          </div>
+        </article>
+
+        <article class="stance">
+          <h3>Ympäristölle ja <a href="https://onehealth.fi/" target="_blank" rel="noopener">yhteiselle terveydelle</a> haitalliset tuet</h3>
+          <div class="prose">
+            <p class="stance__claim">Verorahoilla ei pidä tukea toimintaa, jonka haitat maksaa joku muu.</p>
+            <p>Suomi maksaa luonnolle ja ympäristölle haitallisia tukia miljardiluokan summilla. Pelkästään puupolttoaineiden verottomuuden arvo on vuonna 2027 noin 470 miljoonaa euroa, yli kolme kertaa niin paljon kuin koko ympäristön- ja luonnonsuojelun määräraha. Tällaiset tuet vääristävät markkinoita ja siirtävät laskun tuleville sukupolville.</p>
+            <p>Esimerkki maataloudesta: osa maidontuotannon tuista maksetaan tuotannon määrän mukaan, joten tilan kannattaa kasvattaa eläinmäärää. Lisää eläimiä tarkoittaa lisää lantaa. Peltojen ravinnetilasta riippuen kaikkea lantaa ei välttämättä voi levittää siihen parhaiten soveltuville pelloille. Silloin levitykseen joudutaan käyttämään myös siihen huonosti soveltuvia peltoja, kuten turvemaita. Turvepellot tiivistyvät helposti, ja jos pohjaveden pintaa ei pidetä riittävän korkealla, niiltä vapautuu paljon kasvihuonekaasuja ja ravinteita vesistöihin.</p>
+            <p>Pidän tiettyä määrää maidontuotantoa Suomen oloissa järkevänä jo huoltovarmuuden vuoksi. Sen tukeminen pitää kuitenkin rakentaa niin, ettei se kannusta kasvattamaan eläinmäärää yli peltojen kantokyvyn. Ennen maidontuotantoa pyrkisin vähentämään sian- ja broilerinlihan tuotantoa, koska niihin liittyy suurempi eläintautien ja ihmisiin tarttuvien tautien riski sekä vakavia eläinten hyvinvointiin liittyviä ongelmia.</p>
+            <p>Polttoaineen hintaa en tukisi lainkaan. Jos tukea tarvitaan, kohdentaisin sen suoraan vaikeassa tilanteessa oleville pienituloisille, esimerkiksi niille, joilla on pitkä työmatka. Silloin he voivat itse päättää, käyttävätkö tuen polttoaineeseen vai vaikkapa bussilippuun.</p>
+            <p class="stance__do"><b>Mitä ajan</b> Ajan sitä, että haitalliset tuet kohdennetaan asteittain uudelleen. Maataloudessa tuki sidotaan tuotantomäärän sijaan tuotteen laatuun, jota määritettäessä otetaan huomioon vaikutukset yhteiseen terveyteen ja ympäristöön.</p>
+          </div>
+        </article>
+
+        <article class="stance">
+          <h3>Huoltovarmuus alkaa pellolta</h3>
+          <div class="prose">
+            <p class="stance__claim">Ruokaturva vahvistuu, kun maatilat tuottavat itse energiaa ja korvaavat väkilannoitteita kierrätyslannoitteilla.</p>
+            <p>Suomen maatalous on liian riippuvaista tuontienergiasta ja fossiilisilla polttoaineilla valmistetuista lannoitteista. Venäjän hyökkäyssota on näyttänyt, kuinka haavoittuva tämä riippuvuus on. Energiaveron palautukset helpottavat tilojen ahdinkoa hetkeksi, mutta ylläpitävät samaa riippuvuutta.</p>
+            <p>Maatalouden jätteistä ja sivuvirroista voi tuottaa biokaasua, ja kierrätyslannoitteet voivat tutkitusti korvata mineraalilannoitteita turvallisesti. Samalla eläintiloille kertyvät ravinteet saataisiin kasvinviljelytiloille, ja maaseudulle syntyisi uutta liiketoimintaa. Kerron tästä lisää blogikirjoituksessani <a href="blogi/ratkaisuja-lannasta/">Ratkaisuja lannasta</a>.</p>
+            <p class="stance__do"><b>Mitä ajan</b> Ajan sitä, että maatalouden kriisituet kohdennetaan tilojen omaan uusiutuvaan energiaan, kuten biokaasuun, ja kierrätyslannoitteiden käyttöön. Fossiilisilla polttoaineilla valmistettujen lannoitteiden verottaminen parantaisi kierrätyslannoitteiden kilpailukykyä.</p>
+          </div>
+        </article>
+
+        <article class="stance">
+          <h3>Oikeudenmukainen muutos ruokajärjestelmään</h3>
+          <div class="prose">
+            <p class="stance__claim">Ruoantuotannon on muututtava kestävämmäksi, mutta laskua ei saa jättää yksin viljelijöille.</p>
+            <p>Maatalous kuormittaa ilmastoa, vesistöjä ja luonnon monimuotoisuutta. Siksi ruoantuotannon on muututtava kasvipohjaisemmaksi, asteittain ja ennakoitavasti.</p>
+            <p>Kotimaisten valkuaiskasvien, kuten herneen, härkäpavun ja rypsin, viljelyn ja jalostuksen pitää olla kilpailukykyistä myös tukipolitiikassa. Suomen pitää käyttää oma liikkumavaransa kansallisissa tuissa ja CAP-suunnitelmassa niin, että se kannustaa kasvipohjaiseen tuotantoon, ja ajaa EU:ssa tukijärjestelmän uudistamista samaan suuntaan. Laiduntavia eläimiä tarvitaan silti jatkossakin, jotta perinneympäristöt, kuten niityt ja hakamaat, ja niiden lajisto säilyvät.</p>
+            <p>Muutos ei onnistu, jos viljelijät joutuvat maksajiksi. Kasviproteiinien viljely ja jalostus voivat tuoda maaseudulle uutta yrittäjyyttä ja työtä, ja lannasta jalostetut kierrätyslannoitteet voivat tuoda kotieläintiloille uuden tulonlähteen. Kokemuksesta tiedän, että monimutkaiset ongelmat ratkeavat, kun lähtökohtana on tutkittu tieto ja samassa pöydässä istuvat kaikki osapuolet.</p>
+            <p class="stance__do"><b>Mitä ajan</b> Ajan sitä, että maataloustukia ohjataan asteittain kasvipohjaiseen tuotantoon ja että tuotantosuuntaa vaihtavat tilat saavat neuvontaa ja investointitukea. Kutsuisin viljelijät, tutkijat, elintarvikealan ja ympäristöjärjestöt samaan pöytään sopimaan muutoksen pelisäännöistä.</p>
+          </div>
+        </article>
+
+        <article class="stance">
+          <h3>Muiden eläinten hyvinvointi on myös ihmisten terveyden suojelua</h3>
+          <div class="prose">
+            <p class="stance__claim">Tuotantoeläimillä on oikeus lajinomaiseen käyttäytymiseen ja arvokkaaseen kohteluun. Kun eläimet voivat hyvin, myös tautiriskit pienenevät.</p>
+            <p>Suuret eläintiheydet lisäävät eläintautien, ihmisiin tarttuvien tautien ja antibioottien käytön riskiä. Tutkimuksessamme suomalaisilla sikatiloilla bioturvallisuus eli tautien leviämistä estävät käytännöt oli yhteydessä siihen, kuinka paljon tiloilla esiintyi antibiooteille vastustuskykyisiä bakteereja. Vuonna 2023 lintuinfluenssa levisi Suomessa 71 turkistarhalle, ja THL on arvioinut nykymuotoisen turkistarhauksen jatkuvaksi pandemiariskiksi.</p>
+            <p>Eläinten hyvinvointi on siksi myös ihmisten terveyskysymys. Uskon, että tätä yhteyttä esiin tuomalla parannuksia on mahdollista saada läpi.</p>
+            <p class="stance__do"><b>Mitä ajan</b> Ajan porsitushäkkien ja häkkikasvatuksen kieltämistä, porsaiden kirurgisen kastraation kieltoa ja sitä, että eläimille haitallinen jalostus säädetään rangaistavaksi. Turkistarhaus pitää kieltää kohtuullisilla luopumistuilla ja siirtymäajalla siten, ettei eläinten tarvitse kärsiä siirtymän aikana.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="mission mission--theme" id="teema-tyo" aria-label="Työ, toimeentulo ja oikeudenmukaisuus">
+    <div class="wrap">
+      <p class="mission__k">2 · Työ, toimeentulo ja oikeudenmukaisuus</p>
+      <p class="mission__h">Meillä on tehtävä. Rakennetaan talous, joka pitää huolta ihmisistä ja <span>planeetasta.</span></p>
     </div>
   </section>
 
@@ -750,37 +887,20 @@ a.theme:hover h3,a.theme:focus-visible h3{text-decoration-color:currentColor}
             <p class="stance__claim">Suomen kilpailukyky syntyy siitä, että osaaminen, raaka-aineet ja data jalostetaan arvokkaiksi tuotteiksi täällä.</p>
             <p>Tutkimus ja tuotekehitys synnyttävät uusia tuotteita, yrityksiä ja työpaikkoja. Niistä löytyvät myös ne vihreän siirtymän ratkaisut, joille on kysyntää maailmalla. Siksi tutkimukseen panostaminen on talouspolitiikkaa.</p>
             <p>Metsistämme tehdään lyhytikäisiä tuotteita, ja maankäyttösektori on muuttunut hiilinielusta päästölähteeksi. Jos jalostusaste nousisi, saataisiin esimerkiksi puusta enemmän arvoa: pitkäikäisiä tuotteita, kuten puurakennuksia ja huonekaluja, sekä materiaaleja, jotka korvaavat betonia, terästä ja muovia.</p>
-            <p>Datakeskukset ovat mahdollisuus, jos niistä jää hyötyä Suomeen: verotuloja, pysyviä työpaikkoja, osaamista ja sen kehittämistä sekä hukkalämpöä hyötykäyttöön. Sääntelyn pitää olla vahvaa ja ennakoivaa, jotta Suomeen ei synny pelkkiä halleja. Sipoon valtuustossa jätin datakeskushankkeesta <a href="https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&amp;id=20261086-4" target="_blank" rel="noopener">toimenpidealoitteen</a>.</p>
-            <p class="stance__do"><b>Mitä ajan</b>Ajan sitä, että tutkimuksen ja tuotekehityksen rahoituksen kasvusta pidetään kiinni, että puun käyttöä fossiilisten ja paljon päästöjä aiheuttavien materiaalien korvaajana selvitetään ja että datakeskushankkeita arvioidaan ympäristövaikutusten ohella myös sen mukaan, paljonko arvonlisää ne jättävät Suomeen.</p>
+            <p>Datakeskukset ovat tervetulleita, mutta talon säännöillä. Niistä pitää jäädä Suomeen verotuloja, pysyviä työpaikkoja, osaamista ja hukkalämpöä hyötykäyttöön, lakeja pitää noudattaa eikä arvokasta luontoa saa tuhota. Sääntelyn pitää olla vahvaa ja ennakoivaa, jotta Suomeen ei synny pelkkiä halleja. Sipoon valtuustossa jätin varavaltuutettuna datakeskushankkeesta <a href="https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&amp;id=20261086-4" target="_blank" rel="noopener">toimenpidealoitteen</a>.</p>
+            <p class="stance__do"><b>Mitä ajan</b> Ajan sitä, että tutkimuksen ja tuotekehityksen rahoituksen kasvusta pidetään kiinni, että puun käyttöä fossiilisten ja paljon päästöjä aiheuttavien materiaalien korvaajana selvitetään ja että datakeskushankkeita arvioidaan ympäristövaikutusten ohella myös sen mukaan, paljonko arvonlisää ne jättävät Suomeen.</p>
           </div>
         </article>
 
         <article class="stance">
-          <h3>Luonnon monimuotoisuus suojaa myös terveyttä</h3>
+          <h3>Osaajat jäävät, kun arki toimii heti</h3>
           <div class="prose">
-            <p class="stance__claim">Luonnon monimuotoisuuden suojelu on myös tartuntatautien ja antibioottiresistenssin torjuntaa.</p>
-            <p>Moni vaarallinen epidemia on saanut alkunsa ihmisen aiheuttamasta ympäristömuutoksesta. Malesiassa metsäkato ajoi 1990-luvun lopulla hedelmälepakot sikatiloille, ja niiden levittämä Nipah-virus tappoi yli sata ihmistä. Suomessa vastaava ei ole todennäköistä, mutta kun metsiä hakataan ja viheryhteyksiä katkaistaan, punkkeja levittävät kauriit ja ihmiset kohtaavat yhä useammin.</p>
-            <p>Antibioottiresistenssi on ikivanha ja luonnollinen ilmiö. Bakteerit ovat kilpailleet keskenään antibiooteilla miljardeja vuosia, ja resistenssigeenejä on kaikkialla luonnossa. Monimuotoisessa mikrobiyhteisössä resistentit bakteerit eivät pääse helposti rikastumaan. Kun monimuotoisuus köyhtyy, niille vapautuu tilaa. Siksi luonnon monimuotoisuus voi toimia puskurina antibioottiresistenssiä vastaan.</p>
-            <p class="stance__do"><b>Mitä ajan</b>Sipoossa tein <a href="https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&amp;id=2025910-26" target="_blank" rel="noopener">valtuustoaloitteen</a> luonnon monimuotoisuuden toimintaohjelmasta. Eduskunnassa ajan sitä, että luonnon monimuotoisuus otetaan huomioon osana tartuntatautien ja antibioottiresistenssin torjuntaa.</p>
-          </div>
-        </article>
-
-        <article class="stance">
-          <h3>Huoltovarmuus alkaa pellolta</h3>
-          <div class="prose">
-            <p class="stance__claim">Ruokaturva vahvistuu, kun maatilat tuottavat itse energiaa ja korvaavat väkilannoitteita kierrätyslannoitteilla.</p>
-            <p>Suomen maatalous on liian riippuvaista tuontienergiasta ja fossiilisilla polttoaineilla valmistetuista lannoitteista. Venäjän hyökkäyssota on näyttänyt, kuinka haavoittuva tämä riippuvuus on. Energiaveron palautukset helpottavat tilojen ahdinkoa hetkeksi, mutta ylläpitävät samaa riippuvuutta.</p>
-            <p>Maatalouden jätteistä ja sivuvirroista voi tuottaa biokaasua, ja kierrätyslannoitteet voivat tutkitusti korvata mineraalilannoitteita turvallisesti. Samalla eläintiloille kertyvät ravinteet saataisiin kasvinviljelytiloille, ja maaseudulle syntyisi uutta liiketoimintaa.</p>
-            <p class="stance__do"><b>Mitä ajan</b>Ajan sitä, että maatalouden kriisituet kohdennetaan tilojen omaan uusiutuvaan energiaan, kuten biokaasuun, ja kierrätyslannoitteiden käyttöön.</p>
-          </div>
-        </article>
-
-        <article class="stance">
-          <h3>Julkiset palvelut ihmisiä varten, ei järjestelmiä</h3>
-          <div class="prose">
-            <p class="stance__claim">Julkisen sektorin tehokkuutta pitää mitata palvelujen toimivuudella, ei henkilöstön määrällä.</p>
-            <p>Tehokkuus tarkoittaa, että tarvittavat palvelut tuotetaan mahdollisimman pienellä panoksella. Terveyspalvelujen käyttäjänä minusta tuntuu, että nyt hoidetaan usein järjestelmää eikä potilasta. Kun hoitopolku menee väärin heti alussa, kustannukset kasvavat myöhemmin. Toimiva palvelu on pitkällä aikavälillä myös halvempi.</p>
-            <p class="stance__do"><b>Mitä ajan</b>Ajan sitä, että palvelut suunnitellaan käyttäjän näkökulmasta ja että puhelimessa tehtävän hoidon tarpeen arvioinnin vaikutukset hoidon laatuun ja kokonaiskustannuksiin selvitetään.</p>
+            <p class="stance__claim">Suomen vahvuus on väestötietojärjestelmä: kun ihmisen tiedot ja osoite ovat siellä, asiat hoituvat helposti. Siksi Suomeen muuttavan pitää päästä väestötietojärjestelmään ja palvelujen piiriin mahdollisimman nopeasti.</p>
+            <p>Uudenmaan väestö kasvaa jo nyt lähes kokonaan maahanmuuton ansiosta. Vuosina 2020–2023 yli 80 prosenttia maakunnan väestönkasvusta tuli siitä, että Suomeen muutti enemmän ihmisiä kuin täältä lähti. Uudenmaan liiton mukaan työmarkkinat tarvitsevat paljon työn perässä muuttavia, ja heistä kilpaillaan muun Euroopan kanssa.</p>
+            <p>Yhdysvalloissa ei ole vastaavaa järjestelmää. Tutkijatohtorina jouduin siellä lähes aina todistamaan asuinpaikkani minulle lähetetyillä kirjeillä, joiden lähettäjän piti olla luotettava. Pankkiasiat hoituivat silti ensimmäisenä työpäivänäni alle puolessa tunnissa. Suomessa olen nähnyt, että maahanmuuttajille ja vieraileville tutkijoille juuri pankkiasiat voivat olla vaikeita. Toisaalta Suomessa asiat hoituvat henkilötunnuksella ja verkkopankkitunnuksilla. Jos tulija saisi ne heti, hän pääsisi nopeammin yhteisön täysivaltaiseksi jäseneksi.</p>
+            <p>Yhdysvalloissa tunsin itseni heti tervetulleeksi, mutta Suomessa tulija ei aina koe niin. Ero voi johtua siitä, että Yhdysvaltain vaihto-ohjelmissa yliopisto tai muu organisaatio toimii tulijan isäntänä: se hoitaa paperit, ja viranomainen valvoo isäntää eikä jokaista tulijaa erikseen. Sama malli helpottaisi osaamisen rekrytointia Suomessa.</p>
+            <p>Suomessa opiskelleet ovat investointi, jonka olemme jo maksaneet. Harjoittelut ja opinnäytetyöt alueen yrityksissä sekä maksuton ja joustava suomen ja ruotsin opiskelu auttavat heitä jäämään.</p>
+            <p class="stance__do"><b>Mitä ajan</b> Ajan sitä, että Suomeen muuttava saa henkilötunnuksen jo oleskeluluvan yhteydessä ja että hän saa heti pankkipalvelut, kuten laki edellyttää, sekä vahvan tunnistautumisen. Hyvä malli on International House, jossa viranomaispalvelut hoituvat yhdeltä luukulta. Lupakäsittelyn pitää pysyä nopeana ja ennakoitavana myös jatkossa: Maahanmuuttoviraston vanhentuneet tietojärjestelmät on uudistettava ja yli 20 vuotta vanha, pirstaloitunut ulkomaalaislaki selkeytettävä. Työnantajan tai oppilaitoksen pitää voida toimia tulijan isäntänä ja hoitaa hänen asioitaan. Yrityksen perustamisen pitää olla helppoa myös Suomeen muuttaneelle.</p>
           </div>
         </article>
 
@@ -788,22 +908,78 @@ a.theme:hover h3,a.theme:focus-visible h3{text-decoration-color:currentColor}
           <h3>Perustulo</h3>
           <div class="prose">
             <p class="stance__claim">Perustulo sopii työelämään, jossa yhä useampi saa toimeentulonsa monesta lähteestä. Nykyinen järjestelmä passivoi ihmisiä eikä kannusta toimeliaisuuteen.</p>
-            <p>Esimerkki tiedeyhteisöstä: sama ihminen voi toimia yrittäjänä, tehdä väitöskirjaa, saada apurahaa ja olla välillä osa-aikaisissa palkkatöissä. Jos tulot eivät silti riitä elämiseen, useat tulolähteet vaikeuttavat tuen saamista. Nykyinen järjestelmä lähtee siitä, että tuenhakijan rehellisyyttä epäillään, ja vaatii todistamaan työttömyyttä yhä uudelleen. Tämä pakottaa ihmisen passiiviseksi ja luo toivottomuutta. Perustulo purkaisi toimeentuloloukut ja kannustaisi tarttumaan töihin tai kokeilemaan yrittäjyyttä.</p>
-            <p class="stance__do"><b>Mitä ajan</b>Ajan <a href="https://www.vihreat.fi/perustulo/" target="_blank" rel="noopener">Vihreiden perustulomallia</a>. Siihen asti helpottaisin etuuksien yhdistämistä työ-, yrittäjä- ja apurahatuloihin.</p>
+            <p>Esimerkki tiedeyhteisöstä: sama ihminen voi toimia yrittäjänä, tehdä väitöskirjaa, saada apurahaa ja olla välillä osa-aikaisissa palkkatöissä. Jos tulot eivät silti riitä elämiseen, useat tulolähteet vaikeuttavat tuen saamista. Nykyinen järjestelmä lähtee siitä, että tuenhakijan rehellisyyttä epäillään, ja vaatii todistamaan työttömyyttä yhä uudelleen. Tämä pakottaa ihmisen passiiviseksi ja luo toivottomuutta.</p>
+            <p>Jatkuva todistelu vahvistaa myös ihmisen kuvaa itsestään työttömänä, ja se voi syrjäyttää. Kun todistelu jäisi pois, palvelujen aika riittäisi niiden auttamiseen, jotka tukea todella tarvitsevat. Perustulo purkaisi toimeentuloloukut ja kannustaisi tarttumaan töihin tai kokeilemaan yrittäjyyttä.</p>
+            <p>Ennen kuin perustuloon päästään, pienenkin työn vastaanottamisen pitää aina kannattaa. Suojaosa tarkoittaa, että etuus ei pienene heti ensimmäisestä ansaitusta eurosta. Silloin lyhyet keikat ja osa-aikatyöt eivät rankaise tekijäänsä. Toimeentulotuessa tilanne on nyt erityisen huono: vuoden 2026 alusta jokainen ansaittu euro vähentää tukea saman verran, joten keikkatyöstä ei jää käteen mitään. Työnantajalle taas työttömän palkkaaminen voi tuntua riskiltä, ja lyhyt keikka olisi luonteva tapa kokeilla, miten työ sujuu. Ensimmäisen keikan pitäisi olla askel eteenpäin eikä taloudellinen riski.</p>
+            <p class="stance__do"><b>Mitä ajan</b> Ajan <a href="https://www.vihreat.fi/perustulo/" target="_blank" rel="noopener">Vihreiden perustulomallia</a>. Siihen asti palauttaisin suojaosat myös toimeentulotukeen, jotta keikkatyö kannattaa ja työnantaja ja työnhakija voivat kokeilla yhteistyötä matalalla kynnyksellä. Lisäksi helpottaisin etuuksien yhdistämistä työ-, yrittäjä- ja apurahatuloihin.</p>
           </div>
         </article>
 
         <article class="stance">
-          <h3>Ympäristölle ja <a href="https://onehealth.fi/" target="_blank" rel="noopener">yhteiselle terveydelle</a> haitalliset tuet</h3>
+          <h3>Julkiset palvelut ihmisiä varten, ei järjestelmiä</h3>
           <div class="prose">
-            <p class="stance__claim">Verorahoilla ei pidä tukea toimintaa, jonka haitat maksaa joku muu.</p>
-            <p>Suomi maksaa luonnolle ja ympäristölle haitallisia tukia <a href="https://www.hs.fi/alueet/art-2000012313670.html" target="_blank" rel="noopener">miljardiluokan summilla</a>. Pelkästään puupolttoaineiden verottomuuden arvo on ensi vuonna 470 miljoonaa euroa, yli kolminkertaisesti koko ympäristön- ja luonnonsuojelun määräraha. Tällaiset tuet vääristävät markkinoita ja siirtävät laskun tuleville sukupolville.</p>
-            <p>Esimerkki maataloudesta: osa maidontuotannon tuista maksetaan tuotannon määrän mukaan, joten tilan kannattaa kasvattaa eläinmäärää. Lisää eläimiä tarkoittaa lisää lantaa. Peltojen ravinnetilasta riippuen kaikkea lantaa ei välttämättä voi levittää siihen parhaiten soveltuville pelloille. Silloin levitykseen joudutaan käyttämään myös siihen huonosti soveltuvia peltoja, kuten turvemaita. Turvepellot tiivistyvät helposti, ja jos pohjaveden pintaa ei pidetä riittävän korkealla, niiltä vapautuu paljon kasvihuonekaasuja ja ravinteita vesistöihin.</p>
-            <p>Pidän tiettyä määrää maidontuotantoa Suomen oloissa järkevänä jo huoltovarmuuden vuoksi. Sen tukeminen pitää kuitenkin rakentaa niin, ettei se kannusta kasvattamaan eläinmäärää yli peltojen kantokyvyn. Ennen maidontuotantoa pyrkisin vähentämään sian- ja broilerinlihan tuotantoa, koska niihin liittyy suurempi eläintautien ja ihmisiin tarttuvien tautien riski sekä vakavia eläinten hyvinvointiin liittyviä ongelmia.</p>
-            <p>Turkistarhauksen tukemisesta pitää luopua, ja turkistarhaus pitää kieltää kohtuullisella siirtymäajalla. Polttoaineen hintaa en tukisi lainkaan. Jos tukea tarvitaan, kohdentaisin sen suoraan vaikeassa tilanteessa oleville pienituloisille, esimerkiksi niille, joilla on pitkä työmatka. Silloin he voivat itse päättää, käyttävätkö tuen polttoaineeseen vai vaikkapa bussilippuun.</p>
-            <p class="stance__do"><b>Mitä ajan</b>Ajan sitä, että haitalliset tuet kohdennetaan asteittain uudelleen. Maataloudessa tuki sidotaan tuotantomäärän sijaan tuotteen laatuun, jota määritettäessä otetaan huomioon vaikutukset yhteiseen terveyteen ja ympäristöön. Lisäksi kannatan lannan jalostamista kierrätyslannoitteeksi, jotta siitä tulee maitotiloille myös tulonlähde.</p>
+            <p class="stance__claim">Julkisen sektorin tehokkuutta pitää mitata palvelujen toimivuudella, ei henkilöstön määrällä.</p>
+            <p>Tehokkuus tarkoittaa, että tarvittavat palvelut tuotetaan mahdollisimman pienellä panoksella. Terveyspalvelujen käyttäjänä minusta tuntuu, että nyt hoidetaan usein järjestelmää eikä potilasta. Kun hoitopolku menee väärin heti alussa, kustannukset kasvavat myöhemmin. Toimiva palvelu on pitkällä aikavälillä myös halvempi. Sote-menojen hillitsemiseksi on ehdotettu niin sanottujen vähähyötyisten hoitojen karsimista. Hoidon vaikuttavuus on tärkeä tavoite. Epäilen kuitenkin, että erillinen sääntely karsittavista hoidoista lisäisi hallinnointia ja kuormittaisi julkista sektoria entisestään. Lääkärin pitää olla se, joka päättää potilaalle sopivasta hoidosta. Puhelimessa tehtävässä hoidon tarpeen arvioinnissa lääkäriaikoja voi olla jaossa vain tietty määrä päivässä. Kun ajat loppuvat, ihminen voi joutua hakeutumaan päivystykseen.</p>
+            <p class="stance__do"><b>Mitä ajan</b> Ajan sitä, että potilaan hoidosta päättää lääkäri, että palvelut suunnitellaan käyttäjän näkökulmasta ja että puhelimessa tehtävän hoidon tarpeen arvioinnin vaikutukset hoidon laatuun ja kokonaiskustannuksiin selvitetään, myös se, miten lääkäriaikojen päiväkohtaiset kiintiöt ohjaavat ihmisiä päivystykseen.</p>
           </div>
         </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="mission mission--theme" id="teema-nuoret" aria-label="Lapset, nuoret ja koulutus">
+    <div class="wrap">
+      <p class="mission__k">3 · Lapset, nuoret ja koulutus</p>
+      <p class="mission__h">Meillä on tehtävä. Palautetaan nuorten usko <span>tulevaisuuteen.</span></p>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap stack stack--lg">
+      <div class="stancelist">
+
+        <article class="stance">
+          <h3>Tulevien sukupolvien ei pidä maksaa meidän virheistämme</h3>
+          <div class="prose">
+            <p class="stance__claim">Elämäntapamme laskuja ei saa siirtää nuorille. Nuorten usko tulevaisuuteen palaa, kun ilmastonmuutokseen ja luontokatoon tartutaan nyt, osaaminen kantaa työhön asti, taloudellinen taakka jaetaan tasaisemmin sukupolvien kesken ja päätösten vaikutukset tuleviin sukupolviin arvioidaan etukäteen.</p>
+            <p>Ilmastonmuutos, luontokato ja haitalliset tuet siirtävät aikuisten elämäntavan laskua nuorille ja niille, jotka eivät ole vielä syntyneet. Moni nuori ei usko, että tulevaisuus kantaa. Ajatus siitä, että laskuja ei saa jättää tuleville sukupolville, on kulkenut mukanani koko urani ajan.</p>
+            <p>Huoli tulevaisuudesta on myös taloudellista. Ennen riitti, että opiskeli itselleen hyvän ammatin, mutta nyt osaaminenkaan ei takaa työtä, ja tekoälyn vaikutus työelämään on vielä kysymysmerkki. Lisäksi nuoret maksavat eläkejärjestelmää, joka ei kohtele sukupolvia oikeudenmukaisesti.</p>
+            <p>Kannatan sukupolvivastuulakia, jonka on allekirjoittanut 125 kansanedustajaa kaikista puolueista. Laki ei yksin riitä, mutta se auttaa näkemään päätösten seuraukset. Haitallisten tukien purkaminen alkaa pienentää tuleville sukupolville jätettävää kuormaa.</p>
+            <p>Sama koskee työeläkkeitä. Ne maksetaan pääosin saman vuoden työssäkäyvien maksuilla, ja jokainen sukupolvi maksaa enemmän ja saa vähemmän kuin edellinen. Yksityisten alojen työeläkemaksu on noussut noin neljästä prosentista vuonna 1963 noin 25 prosenttiin palkoista. Puoluetoverini Lauri Lavantin kokoaman aineiston mukaan vuonna 1940 syntyneet saavat maksujaan takaisin <a href="https://lavanti.fi/fi/blog/97/tyoelakkeiden-rahoitus-indeksin-jaadytys/" target="_blank" rel="noopener">noin 4,7-kertaisesti</a>, vuoden 1960 jälkeen syntyneet alle kaksinkertaisesti. Siksi myös maksussa olevien suurimpien työeläkkeiden pitää osallistua julkisen talouden tasapainottamiseen. Takuu- ja kansaneläkkeet sekä alle 2 000 euron työeläkkeet jättäisin säästöjen ulkopuolelle, ja uudistuksesta pitää lähtökohtaisesti sopia kolmikantaisesti. Jos eläkkeiden indeksikorotuksia hillitään, työeläkemaksuja voidaan alentaa. Silloin verotusta voidaan kiristää niin, ettei palkansaajan käteen jäävä osa pienene, ja eläkesäästöt vahvistavat valtion taloutta.</p>
+            <p>Jokainen säästö näkyy valitettavasti jonkun arjessa. Siksi pelkkä sopeuttaminen ei riitä, vaan tarvitaan suunta kohti parempia aikoja. Kurjuuden lupaaminen ei ole visio. Tarvitaan suunnitelma, joka nojaa tutkittuun tietoon.</p>
+            <p class="stance__do"><b>Mitä ajan</b> Ajan sukupolvivastuulakia, jolla päätösten vaikutukset tuleviin sukupolviin arvioidaan, ja sitä, että ilmastonmuutoksen ja luontokadon taloudellisia vaikutuksia tutkitaan, jotta arviot ovat luotettavia. Myös taloudellinen taakka pitää jakaa tasaisemmin sukupolvien kesken.</p>
+          </div>
+        </article>
+
+        <article class="stance">
+          <h3>Oman alan voi löytää myöhemminkin</h3>
+          <div class="prose">
+            <p class="stance__claim">Jokainen nuori tarvitsee aikuisen, joka näkee hänessä mahdollisuuden, ja koulutuspolun, jonka ovet eivät sulkeudu.</p>
+            <p>Minulle sanottiin koulussa, ettei minusta ole mihinkään vaativaan. Ammattikoulun opettajat näkivät paikkaansa etsivän nuoren eivätkä ongelmaa. Laboranttina pomoni ehdotti yliopisto-opintoja, ja aloitin ne 28-vuotiaana. Nykyään olen mikrobiologian dosentti eli yliopiston nimeämä kokenut tutkija ja opettaja, ja johdan omaa tutkimusryhmääni Helsingin yliopistossa. <a href="https://helenpartti.com/lintsarista-tuli-arvostettu-tutkija/" target="_blank" rel="noopener">Lue tarinani</a>.</p>
+            <p>Nuoren elämässä ratkaisevassa asemassa ovat usein aikuiset, jotka uskovat häneen: opettajat, valmentajat ja harrastusten ohjaajat. Ammatillisen koulutuksen pitää antaa taidot sekä työhön että jatko-opintoihin, ja alan vaihtamisen ja aikuisopiskelun pitää olla mahdollista myöhemminkin.</p>
+            <p class="stance__do"><b>Mitä ajan</b> Ajan sitä, että ammatillisen koulutuksen laatua, arvostusta ja lähiopetusta lisätään, että ammattikoulusta pääsee joustavasti korkeakouluun ja että aikuinen voi kouluttautua uudelleen ilman, että toimeentulo katkeaa. Kiusaamisen torjumiseen pitää aktiivisesti etsiä ratkaisuja.</p>
+          </div>
+        </article>
+
+        <article class="stance">
+          <h3>Pelastetaan perustutkimus</h3>
+          <div class="prose">
+            <p class="stance__claim">Tutkimusrahoitusta on liian vähän, ja se kasautuu jo vakiintuneille. Rahoitusta pitää lisätä ja jakaa laajemmin, eikä rahoituksen hankkimisen riskiä saa jättää yksin tutkijoiden kannettavaksi.</p>
+            <p>Lähdin ehdolle, koska tutkittu tieto ei löydä tietään päätöksiin. Tieto syntyy tutkimuksesta, ja uudet ratkaisut syntyvät usein perustutkimuksesta, jonka hyötyä on vaikea määrittää etukäteen.</p>
+            <p>Yliopistojen perusrahoitusta ja kilpailtua kansallista rahoitusta on liian vähän. Se, mitä on, kasautuu helposti niille, jotka ovat jo vakiinnuttaneet asemansa. Tohtoripilotti pahensi tilannetta: rahoitus keskittyi muutamalle harvalle alalle, ja voittajia olivat isot vakiintuneet tutkimusryhmät. Monimuotoisuutta tutkimukseen tuovat nykyään lähinnä säätiöt.</p>
+            <p>Yliopistot ovat ulkoistaneet rahoituksen hankkimisen riskit tutkijoille. Ulkopuolisella rahoituksella työskentelevä tutkija hakee itse oman elantonsa rahoittajilta, ja työ jatkuu vain, jos rahoitus järjestyy. Tutkija kantaa siis yrittäjän riskit ilman yrittäjän mahdollisuutta voittoon. Suurimman taakan kantavat ne, joilla ei ole vakituista työsuhdetta tai jotka työskentelevät apurahalla. Apurahatutkijat jäävät lisäksi usein ilman työterveyshuoltoa ja monella tapaa yliopistoyhteisön reunalle, sillä henkilöstöhallinnossa keskitytään henkilökuntaan. Omasta kokemuksesta tiedän, että paljon yliopiston sisäisiä mahdollisuuksia rajataan ihan turhaan vain henkilökunnalle.</p>
+            <p class="stance__do"><b>Mitä ajan</b> Ajan kilpaillun kansallisen rahoituksen ja yliopistojen perusrahoituksen vahvistamista, jotta yliopistot voivat täyttää vapautuvat tehtävät uudelleen niitä lakkauttamatta sekä tukea oman rahoituksen saanutta tutkijaa, jotta tämä voi jatkaa ja kasvattaa ryhmäänsä. Perusrahoitus on tärkeää myös tutkimusinfran ylläpitämiseksi. Lisäksi pitää luoda siltarahoitus, jolla yliopistot kantavat osan rahoituksen hankintaan liittyvästä riskistä: kun yksi rahoitus päättyy ennen kuin seuraava alkaa, tutkija ja hänen ryhmänsä voivat jatkaa työtä. Apurahatutkijoiden osallisuutta yliopistoyhteisössä pitää parantaa. Apurahalla työskentelevällä tutkijalla pitää olla samat oikeudet ja mahdollisuudet kuin työsuhteessa olevalla, eikä niiden pidä riippua siitä, mistä rahoitus tulee. Tutkimuksen tukeminen on myös sijoitus tulevaisuuteen, joten tutkimuksen rahoituksen kasvusta on pidettävä kiinni yli vaalikausien. Rahoitusta pitää jakaa laajemmin eri aloille ja myös tutkijoille, jotka eivät ole vielä vakiinnuttaneet asemaansa, sillä tämä edesauttaa tieteen uudistumista.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="band band--sand">
+    <div class="wrap stack stack--lg">
+      <div class="stancelist">
 
         <article class="stance">
           <h3>Markkina&shy;vihreät</h3>

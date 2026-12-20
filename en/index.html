@@ -151,6 +151,21 @@ a{color:inherit}
 a.theme{color:inherit;text-decoration:none}
 a.theme h3{text-decoration:underline;text-decoration-color:transparent;text-underline-offset:.15em;transition:text-decoration-color .2s}
 a.theme:hover h3,a.theme:focus-visible h3{text-decoration-color:currentColor}
+@font-face{font-family:"Anton Soft";font-style:normal;font-weight:400;font-display:swap;src:url("../fonts/anton-soft-regular.woff2") format("woff2")}
+.mission{background:var(--green-deep);color:var(--white);padding-block:clamp(3rem,7vw,5rem)}
+.mission__k{font:500 clamp(.95rem,1.4vw,1.15rem)/1 var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.mission__h{font:400 clamp(2.4rem,6.4vw,5.2rem)/1.2 "Anton Soft","Barlow Semi Condensed","Arial Narrow",sans-serif;text-transform:uppercase;margin-top:1.5rem;max-width:16em;overflow-wrap:normal}
+.mission--theme{padding-block:clamp(2.2rem,5vw,3.4rem);border-top:1px solid rgba(217,234,154,.3)}
+.mission--theme .mission__h{font-size:clamp(1.9rem,4.6vw,3.6rem);margin-top:1rem}
+.themenav{display:flex;flex-wrap:wrap;gap:.5rem .6rem}
+.themenav a{font:600 .95rem/1.2 var(--body,inherit);color:var(--tint);border:2px solid var(--tint);padding:.55rem .9rem;text-decoration:none}
+.themenav a:hover,.themenav a:focus-visible{background:var(--tint);color:var(--deep)}
+.themegroups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.25rem 3rem}
+.themegroup{display:flex;flex-direction:column;gap:1.6rem}
+.themes__lead{max-width:44em;margin-bottom:.5rem}
+.band--perusta{background:var(--green-tint,#D9EA9A)}
+@media(max-width:960px){.themegroups{grid-template-columns:minmax(0,1fr)}}
+.mission__h span{color:var(--green-tint);white-space:nowrap}
 .themes--six{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(max-width:960px){.themes--six{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){.themes--six{grid-template-columns:minmax(0,1fr)}}
@@ -389,31 +404,41 @@ a.theme:hover h3,a.theme:focus-visible h3{text-decoration-color:currentColor}
 <section class="band band--sand">
 <div class="wrap stack stack--lg">
 <h2>My positions</h2>
-<div class="themes themes--six">
-<a class="theme" data-view="kantani" href="#kantani">
+<p class="lead themes__lead">All my positions start from the idea that people are of equal worth and that everyone must have the same opportunities to take part in society.</p>
+<div class="themegroups">
+<div class="themegroup">
+<p class="eyebrow">Nature, environment and climate</p>
+<a class="theme" data-anchor="teema-luonto" data-view="kantani" href="#kantani">
+<h3>Biodiversity also protects our health</h3>
+<p>Protecting biodiversity also helps fight infectious diseases and antibiotic resistance.</p>
+</a>
+<a class="theme" data-anchor="teema-luonto" data-view="kantani" href="#kantani">
+<h3>A fair transition for the food system</h3>
+<p>Food production has to become more sustainable, but farmers must not be left to pay the bill alone.</p>
+</a>
+</div>
+<div class="themegroup">
+<p class="eyebrow">Work, livelihood and fairness</p>
+<a class="theme" data-anchor="teema-tyo" data-view="kantani" href="#kantani">
 <h3>Competitiveness through research and innovation</h3>
 <p>Finland's competitiveness comes from turning know-how, raw materials and data into valuable products here.</p>
 </a>
-<a class="theme" data-view="kantani" href="#kantani">
-<h3>Biodiversity also protects health</h3>
-<p>Protecting biodiversity also helps fight infectious diseases and antibiotic resistance.</p>
+<a class="theme" data-anchor="teema-tyo" data-view="kantani" href="#kantani">
+<h3>Skilled people stay when everyday life works from day one</h3>
+<p>People who move to Finland must get into the population information system, and gain access to services, as quickly as possible.</p>
 </a>
-<a class="theme" data-view="kantani" href="#kantani">
-<h3>Security of supply starts in the field</h3>
-<p>Food security improves when farms produce energy themselves and replace mineral fertilisers with recycled fertilisers.</p>
+</div>
+<div class="themegroup">
+<p class="eyebrow">Children, young people and education</p>
+<a class="theme" data-anchor="teema-nuoret" data-view="kantani" href="#kantani">
+<h3>Future generations should not pay for our mistakes</h3>
+<p>The bill for our way of life must not be passed on to young people. Their faith in the future will only return when we tackle climate change and biodiversity loss now, when skills lead all the way to work and when the economic burden is shared more evenly between generations.</p>
 </a>
-<a class="theme" data-view="kantani" href="#kantani">
-<h3>Subsidies that harm the environment and our shared health</h3>
-<p>Tax money should not support activities whose harm is paid for by someone else.</p>
+<a class="theme" data-anchor="teema-nuoret" data-view="kantani" href="#kantani">
+<h3>Let's save basic research</h3>
+<p>Research funding must be increased and spread more widely, and researchers must not be left to carry the risk of securing funding alone.</p>
 </a>
-<a class="theme" data-view="kantani" href="#kantani">
-<h3>Public services for people, not for systems</h3>
-<p>Public sector efficiency should be measured by how well services work, not by the number of staff.</p>
-</a>
-<a class="theme" data-view="kantani" href="#kantani">
-<h3>Basic income</h3>
-<p>Basic income suits a working life where more and more people earn their living from several sources. The current system makes people passive and discourages initiative.</p>
-</a>
+</div>
 </div>
 <p><a class="textlink" data-view="kantani" href="#kantani">Read my positions and the reasons behind them →</a></p>
 </div>
@@ -572,9 +597,112 @@ a.theme:hover h3,a.theme:focus-visible h3{text-decoration-color:currentColor}
 <div class="stack stack--lg">
 <p class="eyebrow">Politics · Positions</p>
 <h1>Where I stand</h1>
-<p class="lead">Here are my positions on a range of issues. My reasoning follows from my guiding principles: we must not exceed the carrying capacity of nature or the limits of human endurance, and we must not leave the bills to future generations.</p>
+<p class="lead">Here are my positions on a range of issues. My reasoning follows from my guiding principles: we must not exceed the carrying capacity of nature or the limits of human endurance, and we must not leave the bills to future generations. The foundation of all my positions is that people are of equal worth. My positions are grouped under the Greens' three main themes.</p>
+<nav class="themenav" aria-label="Themes"><a href="#kantani" data-view="kantani" data-anchor="teema-luonto">Nature, environment and climate</a><a href="#kantani" data-view="kantani" data-anchor="teema-tyo">Work, livelihood and fairness</a><a href="#kantani" data-view="kantani" data-anchor="teema-nuoret">Children, young people and education</a></nav>
 </div>
 <svg aria-label="Vihreät, De Gröna, The Greens" class="logo logo--nega hero__logo" role="img" viewbox="0 0 316.26 98.51"><use href="#logo-nega"></use></svg>
+</div>
+</section>
+<section class="band band--perusta" id="perusta" aria-label="The foundation of my positions">
+<div class="wrap stack stack--lg">
+<p class="eyebrow">The foundation of all my positions</p>
+<div class="stancelist">
+<article class="stance">
+<h3>All people are of equal worth</h3>
+<div class="prose">
+<p class="stance__claim">Everyone must be able to take part in society without discrimination or fear. Equal worth has to show in everyday life, not just on paper.</p>
+<p>Equality and human rights are the foundation of green politics. We must not compromise on them, even when times are hard. Equal opportunities are not real if a person's background, gender, disability, language or sexual orientation limits their chances to study, work or take part in decision-making.</p>
+<p>This idea runs through all my positions. People who move to Finland should quickly become full members of society, every young person should have the chance to find their own path, and services should also work for those whose voices are not heard.</p>
+<p class="stance__do"><b>What I will push for</b>I will push for the impact of laws and budgets on different minority groups to be assessed before decisions are made, and for the people affected by decisions to be heard while they are still being prepared. Work against discrimination must have sufficient resources.</p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<section class="mission mission--theme" id="teema-luonto" aria-label="Nature, environment and climate">
+<div class="wrap">
+<p class="mission__k">1 · Nature, environment and climate</p>
+<p class="mission__h">We have a mission. Let's save <span>biodiversity.</span></p>
+</div>
+</section>
+<section class="band">
+<div class="wrap stack stack--lg">
+<div class="stancelist">
+<article class="stance">
+<h3>Biodiversity also protects our health</h3>
+<div class="prose">
+<p class="stance__claim">Protecting biodiversity also helps fight infectious diseases and antibiotic resistance.</p>
+<p>Many dangerous epidemics began with environmental change caused by humans. In Malaysia in the late 1990s, deforestation drove fruit bats to pig farms, and the Nipah virus they spread killed more than a hundred people. Something similar is unlikely in Finland, but when forests are felled and green corridors are cut, deer that spread ticks and people meet more and more often.</p>
+<p>Antibiotic resistance is an ancient, natural phenomenon. Bacteria have competed with one another using antibiotics for billions of years, and resistance genes are found everywhere in nature. In a diverse microbial community, resistant bacteria do not easily become more common. When diversity declines, room opens up for them. That is why biodiversity can act as a buffer against antibiotic resistance.</p>
+<p class="stance__do"><b>What I will push for</b>In Sipoo I submitted a <a href="https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&amp;id=2025910-26" target="_blank" rel="noopener">council motion</a> for a biodiversity action programme. In Parliament I would push for biodiversity to be taken into account as part of fighting infectious diseases and antibiotic resistance.</p>
+</div>
+</article>
+<article class="stance">
+<h3>Nature and the economy are not opposites</h3>
+<div class="prose">
+<p class="stance__claim">When harm to nature is taken into account from the planning stage, improving nature can become an engine of growth.</p>
+<p>The harm that construction and other land use cause to nature can be managed in an order known as the mitigation hierarchy. First, harm is avoided. If that is not possible, it is reduced and the damage is repaired. Only as a last resort is nature improved somewhere else, which is known as ecological compensation or offsetting. When the rules are clear, companies know in advance what is expected of them, and projects move forward predictably.</p>
+<p>Our economy depends on nature, and climate change and biodiversity loss are economic issues too. Restoration, meaning bringing degraded nature back, and preventing pollution are investments, not just costs. Finnish environmental expertise is in demand around the world. When manure is processed into biogas and recycled fertiliser, fewer nutrients run off into the Baltic Sea and new businesses emerge in the countryside. Green transition solutions are not created in central Helsinki but where there is farming and industry, as in the rest of Uusimaa.</p>
+<p>Nature is also a direct source of income. According to the <a href="https://www.eea.europa.eu/en/analysis/publications/the-importance-of-restoring-nature-in-europe" target="_blank" rel="noopener">European Environment Agency</a>, every euro spent on restoring land ecosystems brings 8–38 euros in benefits. In <a href="https://www.metsa.fi/wp-content/uploads/2025/01/localeconomyimpacts_2024.pdf" target="_blank" rel="noopener">2024</a>, visitors to Finland's national parks brought around 286 million euros to the surrounding areas, along with work equivalent to more than 2,200 person-years. According to <a href="https://lehti.seamk.fi/verkkolehti/seamkin-koordinoima-vertaisarvioitu-tutkimus-selvitti-turvemaiden-ennallistamistalouden-tarpeita/" target="_blank" rel="noopener">a study</a>, restoring peatlands could employ more than a thousand people, and the work often goes to local machinery contractors. Since 2024, development in England has had to <a href="https://www.wildlifetrusts.org/sites/default/files/2025-08/Well-functioning%20BNG%20Final%20report%20eftec%20050825.pdf" target="_blank" rel="noopener">improve nature by at least 10 per cent</a> more than it degrades it, and landowners can sell nature-improving credits to developers.</p>
+<p>In local politics in Sipoo, I have argued that building should be made easier through land use planning rather than exemption permits. A plan can take natural values into account as a whole, and builders know what they are allowed to do.</p>
+<p class="stance__do"><b>What I will push for</b>I will push for the mitigation hierarchy to become a principle of land use and permitting, for clear and reliable rules for ecological compensation, and for restoration to be funded as an investment. One tool is a land use change fee: when forest is cleared or a bog is drained, whoever causes the harm pays for it.</p>
+</div>
+</article>
+<article class="stance">
+<h3>Nuclear power is part of the solution</h3>
+<div class="prose">
+<p class="stance__claim">Faced with climate change, we cannot afford to leave low-emission forms of energy unused.</p>
+<p>Nuclear power produces electricity steadily, whatever the weather, and complements wind and solar power. Nuclear fuel must still be sourced sustainably. Mines should not be opened just anywhere, and an environmental disaster like the one at Talvivaara must never happen again.</p>
+<p>I think small modular reactors (SMRs) are a good idea. But the same rules apply to them as to any other construction and land use: harm to nature is taken into account from the planning stage, and their location is decided through land use planning, not exemption permits.</p>
+<p class="stance__do"><b>What I will push for</b>I will push for nuclear power, including small modular reactors, to be seen as part of a low-emission energy system, for the siting of SMRs to follow the same land use and nature rules as other construction, and for strict environmental conditions on mining.</p>
+</div>
+</article>
+<article class="stance">
+<h3>Subsidies that harm the environment and our <a href="https://onehealth.fi/" target="_blank" rel="noopener">shared health</a></h3>
+<div class="prose">
+<p class="stance__claim">Tax money should not support activities whose harm is paid for by someone else.</p>
+<p>Finland pays <a href="https://www.hs.fi/alueet/art-2000012313670.html" target="_blank" rel="noopener">billions of euros</a> in subsidies that harm nature and the environment. The tax exemption for wood fuels alone will be worth around 470 million euros in 2027, more than three times the entire budget for environmental and nature protection. Subsidies like these distort markets and pass the bill on to future generations.</p>
+<p>An example from agriculture: part of the support for milk production is paid according to output, so it pays for a farm to increase the number of animals. More animals mean more manure. Depending on the nutrient status of the fields, not all the manure can necessarily be spread on the fields best suited to it. Fields poorly suited to spreading, such as peatlands, then have to be used as well. Peat fields compact easily, and if the water table is not kept high enough, they release large amounts of greenhouse gases and leak nutrients into waterways.</p>
+<p>Given Finnish conditions, I consider a certain amount of milk production sensible, if only for security of supply. But support for it must be designed so that it does not encourage farms to keep more animals than their fields can sustain. Before milk production, I would aim to reduce pork and broiler chicken production, as they carry a higher risk of animal diseases and diseases that spread to humans, as well as serious animal welfare problems.</p>
+<p>I would not subsidise the price of fuel at all. If support is needed, I would direct it straight to people on low incomes who are struggling, for example those with a long commute. They could then decide for themselves whether to spend it on fuel or, say, a bus ticket.</p>
+<p class="stance__do"><b>What I will push for</b>I will push for harmful subsidies to be gradually redirected. In agriculture, support should be tied to product quality instead of output, with quality defined to take account of the effects on our shared health and the environment.</p>
+</div>
+</article>
+<article class="stance">
+<h3>Security of supply starts in the field</h3>
+<div class="prose">
+<p class="stance__claim">Food security improves when farms produce energy themselves and replace mineral fertilisers with recycled fertilisers.</p>
+<p>Finnish agriculture is too dependent on imported energy and on fertilisers made with fossil fuels. Russia's war of aggression has shown how vulnerable this dependence is. Energy tax refunds ease the strain on farms for a while, but they keep the same dependence in place.</p>
+<p>Agricultural waste and side streams can be turned into biogas, and research shows that recycled fertilisers can safely replace mineral fertilisers. At the same time, nutrients that build up on livestock farms would reach crop farms, and new business would emerge in the countryside. I write more about this in my blog post <a href="../blogi/ratkaisuja-lannasta/">Ratkaisuja lannasta</a> (in Finnish).</p>
+<p class="stance__do"><b>What I will push for</b>I will push for agricultural crisis support to be directed at farms' own renewable energy, such as biogas, and at the use of recycled fertilisers. Taxing fertilisers made with fossil fuels would make recycled fertilisers more competitive.</p>
+</div>
+</article>
+<article class="stance">
+<h3>A fair transition for the food system</h3>
+<div class="prose">
+<p class="stance__claim">Food production has to become more sustainable, but farmers must not be left to pay the bill alone.</p>
+<p>Agriculture puts pressure on the climate, waterways and biodiversity. That is why food production has to become more plant-based, gradually and predictably.</p>
+<p>Growing and processing domestic protein crops such as peas, faba beans and turnip rape must also be competitive in agricultural support policy. Finland should use its own room for manoeuvre in national subsidies and in its CAP Strategic Plan to encourage plant-based production, and push in the EU for the support system to be reformed in the same direction. Grazing animals will still be needed, so that traditional rural biotopes such as meadows and wooded pastures, and the species that live in them, are preserved.</p>
+<p>The transition will not succeed if farmers end up paying for it. Growing and processing plant proteins can bring new businesses and jobs to the countryside, and recycled fertilisers processed from manure can give livestock farms a new source of income. I know from experience that complex problems get solved when the starting point is research-based knowledge and all parties sit at the same table.</p>
+<p class="stance__do"><b>What I will push for</b>I will push for agricultural subsidies to be gradually steered towards plant-based production, and for farms that change their line of production to receive advice and investment support. I would invite farmers, researchers, the food industry and environmental organisations to the same table to agree on the rules of the transition.</p>
+</div>
+</article>
+<article class="stance">
+<h3>The welfare of other animals also protects human health</h3>
+<div class="prose">
+<p class="stance__claim">Farm animals have the right to behave naturally and to be treated with dignity. When animals are well, the risk of disease falls too.</p>
+<p>High animal densities increase the risk of animal diseases, diseases that spread to humans and antibiotic use. In our research on Finnish pig farms, biosecurity, meaning the practices that stop diseases from spreading, was linked to how many antibiotic-resistant bacteria were found on the farms. In 2023 avian influenza spread to 71 fur farms in Finland, and the Finnish Institute for Health and Welfare (THL) has assessed fur farming in its current form as a constant pandemic risk.</p>
+<p>Animal welfare is therefore also a question of human health. I believe that highlighting this link can help get improvements through.</p>
+<p class="stance__do"><b>What I will push for</b>I will push for a ban on farrowing crates and cage farming, a ban on the surgical castration of piglets, and for breeding that harms animals to be made a punishable offence. Fur farming must be banned with reasonable compensation for giving it up and a transition period, so that animals do not have to suffer during the transition.</p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<section class="mission mission--theme" id="teema-tyo" aria-label="Work, livelihood and fairness">
+<div class="wrap">
+<p class="mission__k">2 · Work, livelihood and fairness</p>
+<p class="mission__h">We have a mission. Let's build an economy that takes care of people and the <span>planet.</span></p>
 </div>
 </section>
 <section class="band">
@@ -586,55 +714,88 @@ a.theme:hover h3,a.theme:focus-visible h3{text-decoration-color:currentColor}
 <p class="stance__claim">Finland's competitiveness comes from turning know-how, raw materials and data into valuable products here.</p>
 <p>Research and development create new products, companies and jobs. They are also where we find the green transition solutions the world wants to buy. That is why investing in research is economic policy.</p>
 <p>Our forests are turned into short-lived products, and the land use sector has gone from a carbon sink to a source of emissions. A higher degree of processing would get more value out of wood, for example: long-lived products such as wooden buildings and furniture, and materials that replace concrete, steel and plastic.</p>
-<p>Data centres are an opportunity if the benefits stay in Finland: tax revenue, lasting jobs, expertise and its development, and waste heat put to use. Regulation must be strong and forward-looking so that Finland does not end up with nothing but empty halls. In the Sipoo council I submitted a <a href="https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&amp;id=20261086-4" rel="noopener" target="_blank">motion</a> on the data centre project.</p>
+<p>Data centres are welcome, but on our terms. Tax revenue, lasting jobs, expertise and waste heat put to use must stay in Finland, the law must be followed and valuable nature must not be destroyed. Regulation must be strong and forward-looking so that Finland does not end up with nothing but empty halls. As a deputy member of the Sipoo council, I submitted a <a href="https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&amp;id=20261086-4" target="_blank" rel="noopener">motion</a> on the data centre project.</p>
 <p class="stance__do"><b>What I will push for</b>I will push to keep the planned increase in research and development funding, to study how wood could replace fossil-based and emission-intensive materials, and to assess data centre projects not only for their environmental impact but also for how much added value they leave in Finland.</p>
 </div>
 </article>
 <article class="stance">
-<h3>Biodiversity also protects health</h3>
+<h3>Skilled people stay when everyday life works from day one</h3>
 <div class="prose">
-<p class="stance__claim">Protecting biodiversity also helps fight infectious diseases and antibiotic resistance.</p>
-<p>Many dangerous epidemics began with environmental change caused by humans. In Malaysia in the late 1990s, deforestation drove fruit bats to pig farms, and the Nipah virus they spread killed more than a hundred people. Something similar is unlikely in Finland, but when forests are felled and green corridors are cut, deer that spread ticks and people meet more and more often.</p>
-<p>Antibiotic resistance is an ancient, natural phenomenon. Bacteria have competed with one another using antibiotics for billions of years, and resistance genes are found everywhere in nature. In a diverse microbial community, resistant bacteria do not easily become more common. When diversity declines, room opens up for them. That is why biodiversity can act as a buffer against antibiotic resistance.</p>
-<p class="stance__do"><b>What I will push for</b>In Sipoo I submitted a <a href="https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&amp;id=2025910-26" rel="noopener" target="_blank">council motion</a> for a biodiversity action programme. In Parliament I will push for biodiversity to be taken into account as part of fighting infectious diseases and antibiotic resistance.</p>
-</div>
-</article>
-<article class="stance">
-<h3>Security of supply starts in the field</h3>
-<div class="prose">
-<p class="stance__claim">Food security improves when farms produce energy themselves and replace mineral fertilisers with recycled fertilisers.</p>
-<p>Finnish agriculture is too dependent on imported energy and on fertilisers made with fossil fuels. Russia's war of aggression has shown how vulnerable this dependence is. Energy tax refunds ease the strain on farms for a while, but they keep the same dependence in place.</p>
-<p>Agricultural waste and side streams can be turned into biogas, and research shows that recycled fertilisers can safely replace mineral fertilisers. At the same time, nutrients that build up on livestock farms would reach crop farms, and new business would emerge in the countryside.</p>
-<p class="stance__do"><b>What I will push for</b>I will push for agricultural crisis support to be directed at farms' own renewable energy, such as biogas, and at the use of recycled fertilisers.</p>
-</div>
-</article>
-<article class="stance">
-<h3>Public services for people, not for systems</h3>
-<div class="prose">
-<p class="stance__claim">Public sector efficiency should be measured by how well services work, not by the number of staff.</p>
-<p>Efficiency means producing the services people need with as little input as possible. As a user of health services, I often feel that today the system is being treated rather than the patient. When a care pathway goes wrong at the very start, costs grow later on. A service that works is also cheaper in the long run.</p>
-<p class="stance__do"><b>What I will push for</b>I will push for services to be designed from the user's point of view, and for a study of how assessing the need for care over the phone affects the quality of care and total costs.</p>
+<p class="stance__claim">Finland's strength is its population information system: once a person's details and address are in it, everything runs smoothly. That is why people who move to Finland must get into the system, and gain access to services, as quickly as possible.</p>
+<p>Uusimaa's population is already growing almost entirely because of immigration. In 2020–2023, more than 80 per cent of the region's population growth came from more people moving to Finland than leaving. According to the Helsinki-Uusimaa Regional Council, the labour market needs many people who move here for work, and we are competing for them with the rest of Europe.</p>
+<p>The United States has no equivalent system. As a postdoctoral researcher there, I almost always had to prove where I lived with letters sent to me by a trusted sender. Even so, my banking was sorted out in under half an hour on my first day at work. In Finland I have seen that banking in particular can be difficult for immigrants and visiting researchers. On the other hand, in Finland everything runs on a personal identity code and online banking credentials. If newcomers got them straight away, they would become full members of the community sooner.</p>
+<p>In the United States I felt welcome right away, but newcomers to Finland do not always feel that way. The difference may be that in US exchange programmes, a university or other organisation acts as the newcomer's host: it handles the paperwork, and the authorities supervise the host rather than each newcomer separately. The same model would make it easier to recruit talent to Finland.</p>
+<p>People who have studied in Finland are an investment we have already paid for. Internships and theses in local companies, along with free and flexible Finnish and Swedish studies, help them stay.</p>
+<p class="stance__do"><b>What I will push for</b>I will push for people moving to Finland to receive a personal identity code together with their residence permit, and to get banking services, as the law requires, and strong electronic identification straight away. A good model is International House, where public services are available in one place. Permit processing must stay fast and predictable: the Finnish Immigration Service's outdated IT systems must be renewed, and the fragmented Aliens Act, now more than 20 years old, must be clarified. An employer or educational institution should be able to act as a newcomer's host and handle their affairs. Starting a business should also be easy for people who have moved to Finland.</p>
 </div>
 </article>
 <article class="stance">
 <h3>Basic income</h3>
 <div class="prose">
 <p class="stance__claim">Basic income suits a working life where more and more people earn their living from several sources. The current system makes people passive and discourages initiative.</p>
-<p>An example from academia: the same person may run a business, write a doctoral thesis, receive grants and work part-time jobs now and then. If their income still isn't enough to live on, having several sources of income makes it harder to get support. The current system starts from suspicion of the applicant's honesty and demands proof of unemployment again and again. This forces people into passivity and breeds hopelessness. Basic income would dismantle the income traps and encourage people to take up work or try entrepreneurship.</p>
-<p class="stance__do"><b>What I will push for</b>I support <a href="https://www.vihreat.fi/perustulo/" rel="noopener" target="_blank">the Greens' basic income model</a> (in Finnish). Until it is in place, I would make it easier to combine benefits with income from work, self-employment and grants.</p>
+<p>An example from academia: the same person may run a business, write a doctoral thesis, receive grants and work part-time jobs now and then. If their income still isn't enough to live on, having several sources of income makes it harder to get support. The current system starts from suspicion of the applicant's honesty and demands proof of unemployment again and again. This forces people into passivity and breeds hopelessness.</p>
+<p>Constantly having to prove it also reinforces a person's image of themselves as unemployed, and can push them to the margins. Without it, services would have time to help those who really need support. Basic income would dismantle the income traps and encourage people to take up work or try entrepreneurship.</p>
+<p>Until we have basic income, taking on even a small job must always pay. An earnings disregard means that a benefit is not reduced from the very first euro earned. Short gigs and part-time work then do not penalise the people who take them. Social assistance is in a particularly bad state right now: since the start of 2026, every euro earned reduces the benefit by the same amount, so nothing is left from gig work. For employers, hiring an unemployed person can feel risky, and a short gig would be a natural way to see how the work goes. A first gig should be a step forward, not a financial risk.</p>
+<p class="stance__do"><b>What I will push for</b>I support <a href="https://www.vihreat.fi/perustulo/" target="_blank" rel="noopener">the Greens' basic income model</a> (in Finnish). Until it is in place, I would bring back earnings disregards in social assistance too, so that gig work pays and employers and jobseekers can try working together with a low threshold. I would also make it easier to combine benefits with income from work, self-employment and grants.</p>
 </div>
 </article>
 <article class="stance">
-<h3>Subsidies that harm the environment and our <a href="https://onehealth.fi/" rel="noopener" target="_blank">shared health</a></h3>
+<h3>Public services for people, not for systems</h3>
 <div class="prose">
-<p class="stance__claim">Tax money should not support activities whose harm is paid for by someone else.</p>
-<p>Finland pays <a href="https://www.hs.fi/alueet/art-2000012313670.html" rel="noopener" target="_blank">billions of euros</a> in subsidies that harm nature and the environment. The tax exemption for wood fuels alone will be worth 470 million euros next year, more than three times the entire budget for environmental and nature protection. Subsidies like these distort markets and pass the bill on to future generations.</p>
-<p>An example from agriculture: part of the support for milk production is paid according to output, so it pays for a farm to increase the number of animals. More animals mean more manure. Depending on the nutrient status of the fields, not all the manure can necessarily be spread on the fields best suited to it. Fields poorly suited to spreading, such as peatlands, then have to be used as well. Peat fields compact easily, and if the water table is not kept high enough, they release large amounts of greenhouse gases and leak nutrients into waterways.</p>
-<p>Given Finnish conditions, I consider a certain amount of milk production sensible, if only for security of supply. But support for it must be designed so that it does not encourage farms to keep more animals than their fields can sustain. Before milk production, I would aim to reduce pork and broiler chicken production, as they carry a higher risk of animal diseases and diseases that spread to humans, as well as serious animal welfare problems.</p>
-<p>Support for fur farming must end, and fur farming must be banned with a reasonable transition period. I would not subsidise the price of fuel at all. If support is needed, I would direct it straight to people on low incomes who are struggling, for example those with a long commute. They could then decide for themselves whether to spend it on fuel or, say, a bus ticket.</p>
-<p class="stance__do"><b>What I will push for</b>I will push for harmful subsidies to be gradually redirected. In agriculture, support should be tied to product quality instead of output, with quality defined to take account of the effects on our shared health and the environment. I also support processing manure into recycled fertiliser so that it becomes a source of income for dairy farms as well.</p>
+<p class="stance__claim">Public sector efficiency should be measured by how well services work, not by the number of staff.</p>
+<p>Efficiency means producing the services people need with as little input as possible. As a user of health services, I often feel that today the system is being treated rather than the patient. When a care pathway goes wrong at the very start, costs grow later on. A service that works is also cheaper in the long run. To rein in health and social care spending, it has been proposed that so-called low-value care should be cut. The effectiveness of care is an important goal. However, I doubt that separate regulation on which treatments to cut would reduce administration; I think it would put even more strain on the public sector. It should be the doctor who decides what care suits the patient. When the need for care is assessed over the phone, only a fixed number of doctor's appointments may be available each day. When they run out, people may end up going to A&amp;E.</p>
+<p class="stance__do"><b>What I will push for</b>I will push for doctors to decide on their patients' care, for services to be designed from the user's point of view, and for a study of how assessing the need for care over the phone affects the quality of care and total costs, including how daily quotas of doctor's appointments steer people to A&amp;E.</p>
 </div>
 </article>
+</div>
+</div>
+</section>
+<section class="mission mission--theme" id="teema-nuoret" aria-label="Children, young people and education">
+<div class="wrap">
+<p class="mission__k">3 · Children, young people and education</p>
+<p class="mission__h">We have a mission. Let's restore young people's faith in the <span>future.</span></p>
+</div>
+</section>
+<section class="band">
+<div class="wrap stack stack--lg">
+<div class="stancelist">
+<article class="stance">
+<h3>Future generations should not pay for our mistakes</h3>
+<div class="prose">
+<p class="stance__claim">The bill for our way of life must not be passed on to young people. Young people's faith in the future returns when we tackle climate change and biodiversity loss now, when skills lead all the way to work, when the economic burden is shared more evenly between generations and when the impact of decisions on future generations is assessed in advance.</p>
+<p>Climate change, biodiversity loss and harmful subsidies pass the bill for adults' way of life on to young people and to those not yet born. Many young people do not believe the future will hold. The idea that we must not leave the bills to future generations has stayed with me throughout my career.</p>
+<p>Worry about the future is also financial. It used to be enough to train for a good profession, but now even skills do not guarantee a job, and the impact of artificial intelligence on working life is still an open question. On top of that, young people are paying into a pension system that does not treat generations fairly.</p>
+<p>I support the intergenerational responsibility act, which has been signed by 125 MPs from all parties. The act alone is not enough, but it helps us see the consequences of decisions. Dismantling harmful subsidies starts to reduce the burden left to future generations.</p>
+<p>The same goes for earnings-related pensions. They are mostly paid for by contributions from people in work that same year, and each generation pays more and gets less than the one before. The earnings-related pension contribution in the private sector has risen from around four per cent of wages in 1963 to around 25 per cent. According to figures compiled by my fellow party member Lauri Lavanti, people born in 1940 get back <a href="https://lavanti.fi/fi/blog/97/tyoelakkeiden-rahoitus-indeksin-jaadytys/" target="_blank" rel="noopener">about 4.7 times</a> what they paid in, while those born after 1960 get back less than twice as much. That is why the largest pensions now being paid must also take part in balancing public finances. I would leave guarantee pensions, national pensions and earnings-related pensions under 2,000 euros out of the savings, and the reform should as a rule be agreed in tripartite talks. If index increases to pensions are restrained, pension contributions can be lowered. Taxes can then be raised without reducing employees' take-home pay, and the pension savings strengthen central government finances.</p>
+<p>Unfortunately, every saving shows in someone's daily life. That is why adjustment alone is not enough; we need a direction towards better times. Promising misery is not a vision. We need a plan that rests on research-based knowledge.</p>
+<p class="stance__do"><b>What I will push for</b>I will push for an intergenerational responsibility act under which the impact of decisions on future generations is assessed, and for research into the economic effects of climate change and biodiversity loss, so that the assessments are reliable. The economic burden must also be shared more evenly between generations.</p>
+</div>
+</article>
+<article class="stance">
+<h3>You can find your field later on, too</h3>
+<div class="prose">
+<p class="stance__claim">Every young person needs an adult who sees potential in them, and an educational path where doors do not close.</p>
+<p>At school I was told I was not cut out for anything demanding. My teachers at vocational school saw a young person looking for her place, not a problem. When I worked as a laboratory technician, my boss suggested university studies, and I started at 28. Today I am a docent in microbiology, a title the university gives to experienced researchers and teachers, and I lead my own research group at the University of Helsinki. <a href="https://helenpartti.com/lintsarista-tuli-arvostettu-tutkija/" target="_blank" rel="noopener">Read my story</a> (in Finnish).</p>
+<p>Adults who believe in young people often play a decisive role in their lives: teachers, coaches and leaders of hobbies. Vocational education should give skills both for work and for further studies, and it should be possible to change fields and study as an adult later on, too.</p>
+<p class="stance__do"><b>What I will push for</b>I will push for more quality, esteem and in-person teaching in vocational education, for smooth routes from vocational school to higher education, and for adults to be able to retrain without losing their income. We must actively look for ways to prevent bullying.</p>
+</div>
+</article>
+<article class="stance">
+<h3>Let's save basic research</h3>
+<div class="prose">
+<p class="stance__claim">There is too little research funding, and it piles up with those who are already established. Funding must be increased and spread more widely, and researchers must not be left to carry the risk of securing funding alone.</p>
+<p>I am standing for election because research-based knowledge does not find its way into decisions. Knowledge comes from research, and new solutions often come from basic research whose benefits are hard to define in advance.</p>
+<p>There is too little core funding for universities and too little competitive national funding. What there is easily piles up with those who have already established their position. The doctoral pilot made things worse: funding was concentrated in a few fields, and the winners were large, established research groups. Today, diversity in research comes mainly from private foundations.</p>
+<p>Universities have outsourced the risks of securing funding to researchers. A researcher working on external funding has to seek their own livelihood from funders, and the work continues only if funding comes through. Researchers therefore carry an entrepreneur's risks without an entrepreneur's chance of profit. The heaviest burden falls on those without a permanent contract or who work on a grant. Grant-funded researchers also often go without occupational health care and are in many ways left on the edges of the university community, because HR focuses on employees. I know from my own experience that many of the university's internal opportunities are needlessly restricted to employees only.</p>
+<p class="stance__do"><b>What I will push for</b>I will push for stronger competitive national funding and university core funding, so that universities can fill vacated posts instead of cutting them, and support researchers who have won their own funding so they can continue and grow their groups. Core funding is also important for maintaining research infrastructure. Bridge funding must also be created, so that universities carry part of the risk of securing funding: when one grant ends before the next begins, researchers and their groups can carry on working. Grant-funded researchers must be included more fully in the university community. A researcher working on a grant must have the same rights and opportunities as one with an employment contract, and these must not depend on where the funding comes from. Supporting research is also an investment in the future, so the increase in research funding must be kept across electoral terms. Funding must be spread more widely across fields and also to researchers who have not yet established themselves, as this helps science renew itself.</p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<section class="band band--sand">
+<div class="wrap stack stack--lg">
+<div class="stancelist">
 <article class="stance">
 <h3>Markkina­vihreät</h3>
 <div class="prose">

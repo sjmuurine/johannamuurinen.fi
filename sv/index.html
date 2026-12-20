@@ -272,6 +272,16 @@ a.theme:hover h3,a.theme:focus-visible h3{text-decoration-color:currentColor}
 .mission{background:var(--green-deep);color:var(--white);padding-block:clamp(3rem,7vw,5rem)}
 .mission__k{font:500 clamp(.95rem,1.4vw,1.15rem)/1 var(--mono);letter-spacing:.1em;text-transform:uppercase}
 .mission__h{font:400 clamp(2.4rem,6.4vw,5.2rem)/1.2 "Anton Soft","Barlow Semi Condensed","Arial Narrow",sans-serif;text-transform:uppercase;margin-top:1.5rem;max-width:16em;overflow-wrap:normal}
+.mission--theme{padding-block:clamp(2.2rem,5vw,3.4rem);border-top:1px solid rgba(217,234,154,.3)}
+.mission--theme .mission__h{font-size:clamp(1.9rem,4.6vw,3.6rem);margin-top:1rem}
+.themenav{display:flex;flex-wrap:wrap;gap:.5rem .6rem}
+.themenav a{font:600 .95rem/1.2 var(--body,inherit);color:var(--tint);border:2px solid var(--tint);padding:.55rem .9rem;text-decoration:none}
+.themenav a:hover,.themenav a:focus-visible{background:var(--tint);color:var(--deep)}
+.themegroups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.25rem 3rem}
+.themegroup{display:flex;flex-direction:column;gap:1.6rem}
+.themes__lead{max-width:44em;margin-bottom:.5rem}
+.band--perusta{background:var(--green-tint,#D9EA9A)}
+@media(max-width:960px){.themegroups{grid-template-columns:minmax(0,1fr)}}
 .mission__h span{color:var(--green-tint);white-space:nowrap}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
@@ -402,31 +412,41 @@ a.theme:hover h3,a.theme:focus-visible h3{text-decoration-color:currentColor}
 <section class="band band--sand">
 <div class="wrap stack stack--lg">
 <h2>Mina ståndpunkter</h2>
-<div class="themes themes--six">
-<a class="theme" data-view="kantani" href="#kantani">
+<p class="lead themes__lead">Alla mina ståndpunkter utgår från att människor är lika värda och att alla ska ha samma möjligheter att delta i samhället.</p>
+<div class="themegroups">
+<div class="themegroup">
+<p class="eyebrow">Natur, miljö och klimat</p>
+<a class="theme" data-anchor="teema-luonto" data-view="kantani" href="#kantani">
+<h3>Biologisk mångfald skyddar också vår hälsa</h3>
+<p>Att skydda den biologiska mångfalden är även att bekämpa smittsamma sjukdomar och antibiotikaresistens.</p>
+</a>
+<a class="theme" data-anchor="teema-luonto" data-view="kantani" href="#kantani">
+<h3>En rättvis omställning av livsmedelssystemet</h3>
+<p>Livsmedelsproduktionen måste bli mer hållbar, men notan får inte lämnas åt odlarna ensamma.</p>
+</a>
+</div>
+<div class="themegroup">
+<p class="eyebrow">Arbete, utkomst och rättvisa</p>
+<a class="theme" data-anchor="teema-tyo" data-view="kantani" href="#kantani">
 <h3>Konkurrenskraft genom forskning och innovation</h3>
 <p>Finlands konkurrenskraft växer när kunnande, råvaror och data förädlas här till värdefulla produkter.</p>
 </a>
-<a class="theme" data-view="kantani" href="#kantani">
-<h3>Biologisk mångfald skyddar också hälsan</h3>
-<p>Att skydda den biologiska mångfalden är även att bekämpa smittsamma sjukdomar och antibiotikaresistens.</p>
+<a class="theme" data-anchor="teema-tyo" data-view="kantani" href="#kantani">
+<h3>Kunniga människor stannar när vardagen fungerar från början</h3>
+<p>Den som flyttar till Finland ska så snabbt som möjligt komma in i befolkningsdatasystemet och få tillgång till tjänsterna.</p>
 </a>
-<a class="theme" data-view="kantani" href="#kantani">
-<h3>Försörjningsberedskapen börjar på åkern</h3>
-<p>Livsmedelsförsörjningen stärks när gårdarna producerar egen energi och använder återvunnen gödsel i stället för handelsgödsel.</p>
+</div>
+<div class="themegroup">
+<p class="eyebrow">Barn, unga och utbildning</p>
+<a class="theme" data-anchor="teema-nuoret" data-view="kantani" href="#kantani">
+<h3>Kommande generationer ska inte betala för våra misstag</h3>
+<p>Notan för vår livsstil får inte skjutas över på de unga. Deras tro på framtiden återvänder först när vi tar itu med klimatet och naturen nu, när kunnandet bär ända till arbetslivet och när den ekonomiska bördan fördelas jämnare mellan generationerna.</p>
 </a>
-<a class="theme" data-view="kantani" href="#kantani">
-<h3>Stöd som skadar miljön och vår gemensamma hälsa</h3>
-<p>Skattepengar ska inte användas till att stödja verksamhet vars skador någon annan betalar för.</p>
+<a class="theme" data-anchor="teema-nuoret" data-view="kantani" href="#kantani">
+<h3>Att rädda grundforskningen</h3>
+<p>Forskningsfinansieringen måste ökas och fördelas bredare, och risken med att skaffa finansiering får inte lämnas åt forskarna ensamma.</p>
 </a>
-<a class="theme" data-view="kantani" href="#kantani">
-<h3>Offentliga tjänster för människor, inte för system</h3>
-<p>Den offentliga sektorns effektivitet ska mätas med hur väl tjänsterna fungerar, inte med antalet anställda.</p>
-</a>
-<a class="theme" data-view="kantani" href="#kantani">
-<h3>Basinkomst</h3>
-<p>Basinkomst passar ett arbetsliv där allt fler får sin utkomst från flera håll. Dagens system passiviserar människor och uppmuntrar inte till aktivitet.</p>
-</a>
+</div>
 </div>
 <p><a class="textlink" data-view="kantani" href="#kantani">Läs mina ståndpunkter och motiveringar →</a></p>
 </div>
@@ -585,9 +605,112 @@ a.theme:hover h3,a.theme:focus-visible h3{text-decoration-color:currentColor}
 <div class="stack stack--lg">
 <p class="eyebrow">Politik · Ståndpunkter</p>
 <h1>Vad jag tycker</h1>
-<p class="lead">Här är mina ståndpunkter i olika frågor. Mina motiveringar utgår från mina ledstjärnor: naturens bärkraft och människans uthållighetsförmåga får inte överskridas, och kostnader får inte lämnas åt kommande generationer.</p>
+<p class="lead">Här är mina ståndpunkter i olika frågor. Mina motiveringar utgår från mina ledstjärnor: naturens bärkraft och människans uthållighetsförmåga får inte överskridas, och kostnader får inte lämnas åt kommande generationer. Grunden för alla mina ståndpunkter är att människor är lika värda. Ståndpunkterna är grupperade enligt De Grönas tre huvudteman.</p>
+<nav class="themenav" aria-label="Teman"><a href="#kantani" data-view="kantani" data-anchor="teema-luonto">Natur, miljö och klimat</a><a href="#kantani" data-view="kantani" data-anchor="teema-tyo">Arbete, utkomst och rättvisa</a><a href="#kantani" data-view="kantani" data-anchor="teema-nuoret">Barn, unga och utbildning</a></nav>
 </div>
 <svg aria-label="Vihreät, De Gröna, The Greens" class="logo logo--nega hero__logo" role="img" viewbox="0 0 316.26 98.51"><use href="#logo-nega"></use></svg>
+</div>
+</section>
+<section class="band band--perusta" id="perusta" aria-label="Grunden för mina ståndpunkter">
+<div class="wrap stack stack--lg">
+<p class="eyebrow">Grunden för alla mina ståndpunkter</p>
+<div class="stancelist">
+<article class="stance">
+<h3>Alla människor är lika värda</h3>
+<div class="prose">
+<p class="stance__claim">Alla måste kunna delta i samhället utan diskriminering och rädsla. Att alla är lika värda måste synas i vardagen, inte bara på papperet.</p>
+<p>Likabehandling och mänskliga rättigheter är grunden för grön politik. Vi får inte ge avkall på dem ens när tiderna är svåra. Lika möjligheter blir inte verklighet om en människas bakgrund, kön, funktionsnedsättning, språk eller sexuella läggning begränsar hennes möjligheter att studera, arbeta eller delta i beslutsfattandet.</p>
+<p>Den här tanken går igen i alla mina ståndpunkter. Den som flyttar till Finland ska snabbt bli en fullvärdig medlem av samhället, varje ung människa ska få möjlighet att hitta sin egen väg, och tjänsterna ska fungera också för dem vars röst inte hörs.</p>
+<p class="stance__do"><b>Det här driver jag</b>Jag driver att konsekvenserna av lagar och budgetar för olika minoritetsgrupper bedöms innan besluten fattas och att de som besluten gäller hörs redan i beredningsskedet. Arbetet mot diskriminering ska ha tillräckliga resurser.</p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<section class="mission mission--theme" id="teema-luonto" aria-label="Natur, miljö och klimat">
+<div class="wrap">
+<p class="mission__k">1 · Natur, miljö och klimat</p>
+<p class="mission__h">Vi har ett uppdrag. Att rädda den biologiska <span>mångfalden.</span></p>
+</div>
+</section>
+<section class="band">
+<div class="wrap stack stack--lg">
+<div class="stancelist">
+<article class="stance">
+<h3>Biologisk mångfald skyddar också vår hälsa</h3>
+<div class="prose">
+<p class="stance__claim">Att skydda den biologiska mångfalden är även att bekämpa smittsamma sjukdomar och antibiotikaresistens.</p>
+<p>Många farliga epidemier har sitt ursprung i miljöförändringar som människan orsakat. I Malaysia drev avskogningen i slutet av 1990-talet flyghundar till svingårdar, och Nipahviruset som de spred dödade över hundra människor. Något motsvarande är inte sannolikt i Finland, men när skog avverkas och gröna korridorer bryts möts rådjur, som sprider fästingar, och människor allt oftare.</p>
+<p>Antibiotikaresistens är ett urgammalt och naturligt fenomen. Bakterier har konkurrerat med varandra med hjälp av antibiotika i miljarder år, och resistensgener finns överallt i naturen. I ett mångsidigt mikrobsamhälle har resistenta bakterier svårt att bli vanligare. När mångfalden utarmas frigörs utrymme för dem. Därför kan den biologiska mångfalden fungera som en buffert mot antibiotikaresistens.</p>
+<p class="stance__do"><b>Det här driver jag</b>I Sibbo lämnade jag en <a href="https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&amp;id=2025910-26" target="_blank" rel="noopener">fullmäktigemotion</a> om ett åtgärdsprogram för biologisk mångfald. I riksdagen skulle jag driva att den biologiska mångfalden beaktas som en del av arbetet mot smittsamma sjukdomar och antibiotikaresistens.</p>
+</div>
+</article>
+<article class="stance">
+<h3>Natur och ekonomi står inte i motsats till varandra</h3>
+<div class="prose">
+<p class="stance__claim">När naturskadorna beaktas redan i planeringsskedet kan en bättre natur bli en motor för tillväxt.</p>
+<p>Naturskador från byggande och annan markanvändning kan hanteras i en ordning som kallas skadelindringshierarkin. Först undviks skadorna. Om det inte går minskas de och spåren åtgärdas. Först som sista utväg förbättras naturen på ett annat ställe, vilket kallas ekologisk kompensation. När spelreglerna är tydliga vet företagen på förhand vad som förväntas av dem, och projekten framskrider förutsägbart.</p>
+<p>Vår ekonomi är beroende av naturen, och klimatförändringen och förlusten av biologisk mångfald är också ekonomiska frågor. Restaurering, det vill säga att återställa försvagad natur, och att förebygga miljöförstöring är investeringar och inte bara kostnader. Det finns efterfrågan på finländskt miljökunnande i världen. När stallgödsel förädlas till biogas och återvunnen gödsel rinner mindre näringsämnen ut i Östersjön och det uppstår företag på landsbygden. Lösningarna för den gröna omställningen uppstår inte i centrala Helsingfors utan där det finns jordbruk och industri, som i övriga Nyland.</p>
+<p>Naturen är också en direkt inkomstkälla. Enligt <a href="https://www.eea.europa.eu/en/analysis/publications/the-importance-of-restoring-nature-in-europe" target="_blank" rel="noopener">Europeiska miljöbyrån</a> ger varje euro som används till att restaurera landekosystem 8–38 euro i nytta. Besökarna i Finlands nationalparker förde <a href="https://www.metsa.fi/wp-content/uploads/2025/01/localeconomyimpacts_2024.pdf" target="_blank" rel="noopener">år 2024</a> omkring 286 miljoner euro och arbete motsvarande över 2 200 årsverken till närområdena. Enligt <a href="https://lehti.seamk.fi/verkkolehti/seamkin-koordinoima-vertaisarvioitu-tutkimus-selvitti-turvemaiden-ennallistamistalouden-tarpeita/" target="_blank" rel="noopener">en studie</a> skulle restaurering av torvmarker kunna sysselsätta över tusen människor, och arbetet går ofta till lokala maskinentreprenörer. I England måste byggande sedan 2024 <a href="https://www.wildlifetrusts.org/sites/default/files/2025-08/Well-functioning%20BNG%20Final%20report%20eftec%20050825.pdf" target="_blank" rel="noopener">förbättra naturen med minst 10 procent</a> mer än det försvagar den, och markägare kan sälja naturförbättrande kompensation till byggherrar.</p>
+<p>I lokalpolitiken i Sibbo har jag försvarat att byggandet ska underlättas genom planläggning och inte genom undantagslov. I en plan kan naturvärdena beaktas som en helhet, och byggarna vet vad som är tillåtet.</p>
+<p class="stance__do"><b>Det här driver jag</b>Jag driver att skadelindringshierarkin blir en princip för markanvändning och tillstånd, att tydliga och tillförlitliga spelregler skapas för ekologisk kompensation och att restaurering finansieras som en investering. Ett sätt är en avgift för ändrad markanvändning: när skog röjs eller myr dikas betalar den som orsakar skadan för den.</p>
+</div>
+</article>
+<article class="stance">
+<h3>Kärnkraften är en del av lösningen</h3>
+<div class="prose">
+<p class="stance__claim">Inför klimatförändringen har vi inte råd att låta bli att använda energiformer med låga utsläpp.</p>
+<p>Kärnkraften producerar el jämnt oberoende av vädret och kompletterar vind- och solkraften. Kärnbränslet måste ändå anskaffas på ett hållbart sätt. Gruvor ska inte grundas var som helst, och en miljökatastrof som den i Talvivaara får aldrig upprepas.</p>
+<p>Små modulära reaktorer, så kallade SMR-anläggningar (Small Modular Reactor), är enligt mig en bra idé. För dem gäller ändå samma regler som för annat byggande och annan markanvändning: naturskadorna beaktas redan i planeringsskedet, och placeringen avgörs genom planläggning och inte genom undantagslov.</p>
+<p class="stance__do"><b>Det här driver jag</b>Jag driver att kärnkraften, också små modulära reaktorer, ses som en del av ett energisystem med låga utsläpp, att samma regler för markanvändning och hänsyn till naturen tillämpas på placeringen av SMR-anläggningar som på annat byggande och att gruvdriften får stränga miljövillkor.</p>
+</div>
+</article>
+<article class="stance">
+<h3>Stöd som skadar miljön och vår <a href="https://onehealth.fi/" target="_blank" rel="noopener">gemensamma hälsa</a></h3>
+<div class="prose">
+<p class="stance__claim">Skattepengar ska inte användas till att stödja verksamhet vars skador någon annan betalar för.</p>
+<p>Finland betalar stöd som skadar naturen och miljön <a href="https://www.hs.fi/alueet/art-2000012313670.html" target="_blank" rel="noopener">till ett värde av miljarder euro</a>. Enbart skattefriheten för träbränslen är år 2027 värd omkring 470 miljoner euro, mer än tre gånger så mycket som hela anslaget för miljö- och naturskydd. Sådana stöd snedvrider marknaden och skjuter över kostnaderna på kommande generationer.</p>
+<p>Ett exempel från jordbruket: en del av stöden till mjölkproduktionen betalas enligt produktionsmängden, så det lönar sig för gården att öka antalet djur. Fler djur betyder mer stallgödsel. Beroende på åkrarnas näringsstatus går det inte alltid att sprida all gödsel på de åkrar som lämpar sig bäst för det. Då måste man sprida den också på åkrar som lämpar sig dåligt, till exempel torvmarker. Torvåkrar packas lätt, och om grundvattenytan inte hålls tillräckligt hög frigörs stora mängder växthusgaser från dem och näringsämnen läcker ut i vattendragen.</p>
+<p>I finländska förhållanden anser jag att en viss mängd mjölkproduktion är förnuftig redan av försörjningsberedskapsskäl. Stödet till den måste ändå byggas upp så att det inte uppmuntrar till att öka antalet djur mer än åkrarna tål. Före mjölkproduktionen skulle jag försöka minska produktionen av gris- och broilerkött, eftersom den är förknippad med en större risk för djursjukdomar och sjukdomar som smittar människor samt med allvarliga problem för djurens välfärd.</p>
+<p>Bränslepriset skulle jag inte subventionera alls. Om stöd behövs skulle jag rikta det direkt till låginkomsttagare i en svår situation, till exempel till dem som har lång väg till jobbet. Då kan de själva bestämma om de använder stödet till bränsle eller till exempel till en bussbiljett.</p>
+<p class="stance__do"><b>Det här driver jag</b>Jag driver att skadliga stöd stegvis riktas om. Inom jordbruket ska stödet kopplas till produktens kvalitet i stället för till produktionsmängden, och när kvaliteten fastställs ska konsekvenserna för vår gemensamma hälsa och miljön beaktas.</p>
+</div>
+</article>
+<article class="stance">
+<h3>Försörjningsberedskapen börjar på åkern</h3>
+<div class="prose">
+<p class="stance__claim">Livsmedelsförsörjningen stärks när gårdarna producerar egen energi och använder återvunnen gödsel i stället för handelsgödsel.</p>
+<p>Finlands jordbruk är för beroende av importerad energi och av gödsel som tillverkas med fossila bränslen. Rysslands anfallskrig har visat hur sårbart det beroendet är. Återbäringen av energiskatt lättar gårdarnas svåra läge för stunden, men upprätthåller samma beroende.</p>
+<p>Av jordbrukets avfall och sidoströmmar kan man producera biogas, och forskningen visar att återvunnen gödsel tryggt kan ersätta mineralgödsel. Samtidigt skulle näringsämnen som samlas på husdjursgårdarna komma till nytta på växtodlingsgårdarna, och det skulle uppstå ny affärsverksamhet på landsbygden. Jag skriver mer om detta i blogginlägget <a href="../blogi/ratkaisuja-lannasta/">Ratkaisuja lannasta</a> (på finska).</p>
+<p class="stance__do"><b>Det här driver jag</b>Jag driver att jordbrukets krisstöd riktas till gårdarnas egen förnybara energi, till exempel biogas, och till användningen av återvunnen gödsel. En skatt på gödsel som tillverkas med fossila bränslen skulle förbättra den återvunna gödselns konkurrenskraft.</p>
+</div>
+</article>
+<article class="stance">
+<h3>En rättvis omställning av livsmedelssystemet</h3>
+<div class="prose">
+<p class="stance__claim">Livsmedelsproduktionen måste bli mer hållbar, men notan får inte lämnas åt odlarna ensamma.</p>
+<p>Jordbruket belastar klimatet, vattendragen och den biologiska mångfalden. Därför måste livsmedelsproduktionen bli mer växtbaserad, stegvis och förutsägbart.</p>
+<p>Odlingen och förädlingen av inhemska proteingrödor, som ärter, åkerbönor och rybs, måste vara konkurrenskraftiga också i stödpolitiken. Finland ska använda sitt eget handlingsutrymme i de nationella stöden och i CAP-planen så att det uppmuntrar till växtbaserad produktion, och driva en reform av stödsystemet i samma riktning i EU. Betande djur behövs ändå också i fortsättningen, för att vårdbiotoper som ängar och hagmarker och deras arter ska bevaras.</p>
+<p>Omställningen lyckas inte om odlarna får betala. Odling och förädling av växtproteiner kan ge ny företagsamhet och nya jobb på landsbygden, och återvunnen gödsel som förädlats av stallgödsel kan bli en ny inkomstkälla för husdjursgårdarna. Av erfarenhet vet jag att komplicerade problem löses när man utgår från forskad kunskap och alla parter sitter vid samma bord.</p>
+<p class="stance__do"><b>Det här driver jag</b>Jag driver att jordbruksstöden stegvis styrs till växtbaserad produktion och att gårdar som byter produktionsinriktning får rådgivning och investeringsstöd. Jag skulle bjuda in odlare, forskare, livsmedelsbranschen och miljöorganisationer till samma bord för att komma överens om spelreglerna för omställningen.</p>
+</div>
+</article>
+<article class="stance">
+<h3>Andra djurs välfärd skyddar också människors hälsa</h3>
+<div class="prose">
+<p class="stance__claim">Produktionsdjur har rätt till ett artspecifikt beteende och till ett värdigt bemötande. När djuren mår bra minskar också riskerna för sjukdomar.</p>
+<p>Stora djurtätheter ökar risken för djursjukdomar, sjukdomar som smittar människor och användning av antibiotika. I vår forskning på finländska svingårdar hängde biosäkerheten, alltså de rutiner som hindrar sjukdomar från att spridas, ihop med hur mycket antibiotikaresistenta bakterier som fanns på gårdarna. År 2023 spred sig fågelinfluensan till 71 pälsdjursfarmer i Finland, och THL har bedömt att pälsdjursuppfödning i sin nuvarande form är en ständig pandemirisk.</p>
+<p>Djurens välfärd är därför också en fråga om människors hälsa. Jag tror att det går att få igenom förbättringar genom att lyfta fram det sambandet.</p>
+<p class="stance__do"><b>Det här driver jag</b>Jag driver ett förbud mot grisningsburar och burhållning, ett förbud mot kirurgisk kastrering av smågrisar och att avel som skadar djuren ska vara straffbar. Pälsdjursuppfödningen ska förbjudas med skäliga avvecklingsstöd och en övergångstid, så att djuren inte behöver lida under övergången.</p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<section class="mission mission--theme" id="teema-tyo" aria-label="Arbete, utkomst och rättvisa">
+<div class="wrap">
+<p class="mission__k">2 · Arbete, utkomst och rättvisa</p>
+<p class="mission__h">Vi har ett uppdrag. Att bygga en ekonomi som tar hand om människorna och <span>planeten.</span></p>
 </div>
 </section>
 <section class="band">
@@ -599,55 +722,88 @@ a.theme:hover h3,a.theme:focus-visible h3{text-decoration-color:currentColor}
 <p class="stance__claim">Finlands konkurrenskraft växer när kunnande, råvaror och data förädlas här till värdefulla produkter.</p>
 <p>Forskning och produktutveckling skapar nya produkter, företag och arbetsplatser. Där finns också de lösningar inom den gröna omställningen som det finns efterfrågan på i världen. Därför är satsningar på forskning ekonomisk politik.</p>
 <p>Av våra skogar tillverkas kortlivade produkter, och markanvändningssektorn har förvandlats från en kolsänka till en utsläppskälla. Om förädlingsgraden steg skulle vi till exempel få mer värde ur träet: långlivade produkter som trähus och möbler samt material som ersätter betong, stål och plast.</p>
-<p>Datacenter är en möjlighet om nyttan stannar i Finland: skatteintäkter, bestående arbetsplatser, kunnande och utveckling av det samt spillvärme som tas till vara. Regleringen måste vara stark och förutseende, så att det inte bara uppstår tomma hallar i Finland. I Sibbo fullmäktige lämnade jag en <a href="https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&amp;id=20261086-4" rel="noopener" target="_blank">åtgärdsmotion</a> om datacenterprojektet.</p>
+<p>Datacenter är välkomna, men på husets villkor. Skatteintäkter, bestående arbetsplatser, kunnande och spillvärme som tas till vara måste stanna i Finland, lagarna måste följas och värdefull natur får inte förstöras. Regleringen måste vara stark och förutseende, så att det inte bara uppstår tomma hallar i Finland. Som ersättare i Sibbo fullmäktige lämnade jag en <a href="https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&amp;id=20261086-4" target="_blank" rel="noopener">åtgärdsmotion</a> om datacenterprojektet.</p>
 <p class="stance__do"><b>Det här driver jag</b>Jag driver att den ökade finansieringen av forskning och produktutveckling hålls fast vid, att möjligheterna att ersätta fossila och utsläppsintensiva material med trä utreds och att datacenterprojekt bedöms inte bara utifrån miljökonsekvenserna utan också utifrån hur mycket mervärde de lämnar i Finland.</p>
 </div>
 </article>
 <article class="stance">
-<h3>Biologisk mångfald skyddar också hälsan</h3>
+<h3>Kunniga människor stannar när vardagen fungerar från början</h3>
 <div class="prose">
-<p class="stance__claim">Att skydda den biologiska mångfalden är även att bekämpa smittsamma sjukdomar och antibiotikaresistens.</p>
-<p>Många farliga epidemier har sitt ursprung i miljöförändringar som människan orsakat. I Malaysia drev avskogningen i slutet av 1990-talet flyghundar till svingårdar, och Nipahviruset som de spred dödade över hundra människor. Något motsvarande är inte sannolikt i Finland, men när skog avverkas och gröna korridorer bryts möts rådjur, som sprider fästingar, och människor allt oftare.</p>
-<p>Antibiotikaresistens är ett urgammalt och naturligt fenomen. Bakterier har konkurrerat med varandra med hjälp av antibiotika i miljarder år, och resistensgener finns överallt i naturen. I ett mångsidigt mikrobsamhälle har resistenta bakterier svårt att bli vanligare. När mångfalden utarmas frigörs utrymme för dem. Därför kan den biologiska mångfalden fungera som en buffert mot antibiotikaresistens.</p>
-<p class="stance__do"><b>Det här driver jag</b>I Sibbo lämnade jag en <a href="https://sipoofi.oncloudos.com/cgi/DREQUEST.PHP?page=meetingitem&amp;id=2025910-26" rel="noopener" target="_blank">fullmäktigemotion</a> om ett åtgärdsprogram för biologisk mångfald. I riksdagen driver jag att den biologiska mångfalden beaktas som en del av arbetet mot smittsamma sjukdomar och antibiotikaresistens.</p>
-</div>
-</article>
-<article class="stance">
-<h3>Försörjningsberedskapen börjar på åkern</h3>
-<div class="prose">
-<p class="stance__claim">Livsmedelsförsörjningen stärks när gårdarna producerar egen energi och använder återvunnen gödsel i stället för handelsgödsel.</p>
-<p>Finlands jordbruk är för beroende av importerad energi och av gödsel som tillverkas med fossila bränslen. Rysslands anfallskrig har visat hur sårbart det beroendet är. Återbäringen av energiskatt lättar gårdarnas svåra läge för stunden, men upprätthåller samma beroende.</p>
-<p>Av jordbrukets avfall och sidoströmmar kan man producera biogas, och forskningen visar att återvunnen gödsel tryggt kan ersätta mineralgödsel. Samtidigt skulle näringsämnen som samlas på husdjursgårdarna komma till nytta på växtodlingsgårdarna, och det skulle uppstå ny affärsverksamhet på landsbygden.</p>
-<p class="stance__do"><b>Det här driver jag</b>Jag driver att jordbrukets krisstöd riktas till gårdarnas egen förnybara energi, till exempel biogas, och till användningen av återvunnen gödsel.</p>
-</div>
-</article>
-<article class="stance">
-<h3>Offentliga tjänster för människor, inte för system</h3>
-<div class="prose">
-<p class="stance__claim">Den offentliga sektorns effektivitet ska mätas med hur väl tjänsterna fungerar, inte med antalet anställda.</p>
-<p>Effektivitet betyder att de tjänster som behövs produceras med så liten insats som möjligt. Som användare av hälsovården upplever jag att man i dag ofta sköter systemet och inte patienten. När vårdkedjan går fel redan i början växer kostnaderna senare. En tjänst som fungerar är också billigare på lång sikt.</p>
-<p class="stance__do"><b>Det här driver jag</b>Jag driver att tjänsterna planeras utifrån användarens perspektiv och att det utreds hur bedömningen av vårdbehov per telefon påverkar vårdens kvalitet och de totala kostnaderna.</p>
+<p class="stance__claim">Finlands styrka är befolkningsdatasystemet: när en människas uppgifter och adress finns där löper allt smidigt. Därför ska den som flyttar till Finland så snabbt som möjligt komma in i befolkningsdatasystemet och få tillgång till tjänsterna.</p>
+<p>Nylands befolkning växer redan nu nästan enbart tack vare invandringen. Åren 2020–2023 berodde över 80 procent av landskapets befolkningstillväxt på att fler människor flyttade till Finland än härifrån. Enligt Nylands förbund behöver arbetsmarknaden många som flyttar hit för att arbeta, och om dem konkurrerar vi med resten av Europa.</p>
+<p>I USA finns inget motsvarande system. Som postdoktoral forskare där måste jag nästan alltid bevisa var jag bodde med brev som skickats till mig från en pålitlig avsändare. Bankärendena ordnades ändå på under en halvtimme min första arbetsdag. I Finland har jag sett att just bankärendena kan vara svåra för invandrare och gästforskare. Å andra sidan sköts ärendena i Finland med personbeteckning och nätbankskoder. Om den som kommer hit fick dem genast skulle hon snabbare bli en fullvärdig medlem av samhället.</p>
+<p>I USA kände jag mig genast välkommen, men i Finland upplever den som kommer hit inte alltid det. Skillnaden kan bero på att ett universitet eller en annan organisation i de amerikanska utbytesprogrammen fungerar som värd för den som kommer: värden sköter pappren, och myndigheten övervakar värden i stället för varje enskild person. Samma modell skulle göra det lättare att rekrytera kunniga personer till Finland.</p>
+<p>De som har studerat i Finland är en investering som vi redan har betalat för. Praktik och examensarbeten i företag i regionen samt avgiftsfria och flexibla studier i finska och svenska hjälper dem att stanna.</p>
+<p class="stance__do"><b>Det här driver jag</b>Jag driver att den som flyttar till Finland får en personbeteckning redan i samband med uppehållstillståndet och genast får banktjänster, som lagen kräver, samt stark autentisering. En bra modell är International House, där myndighetstjänsterna sköts på ett och samma ställe. Tillståndshanteringen måste vara snabb och förutsägbar också i fortsättningen: Migrationsverkets föråldrade informationssystem måste förnyas och den över 20 år gamla, splittrade utlänningslagen förtydligas. En arbetsgivare eller läroanstalt ska kunna fungera som värd för den som kommer och sköta hennes ärenden. Det ska vara lätt att starta företag också för den som har flyttat till Finland.</p>
 </div>
 </article>
 <article class="stance">
 <h3>Basinkomst</h3>
 <div class="prose">
 <p class="stance__claim">Basinkomst passar ett arbetsliv där allt fler får sin utkomst från flera håll. Dagens system passiviserar människor och uppmuntrar inte till aktivitet.</p>
-<p>Ett exempel från forskarvärlden: samma person kan vara företagare, skriva en doktorsavhandling, få stipendier och emellanåt ha deltidsanställningar. Om inkomsterna ändå inte räcker att leva på gör de många inkomstkällorna det svårare att få stöd. Dagens system utgår från att den sökandes ärlighet ifrågasätts och kräver att man om och om igen bevisar att man är arbetslös. Det tvingar människor till passivitet och skapar hopplöshet. Basinkomst skulle avveckla inkomstfällorna och uppmuntra människor att ta emot arbete eller pröva på företagande.</p>
-<p class="stance__do"><b>Det här driver jag</b>Jag driver <a href="https://www.vihreat.fi/perustulo/" rel="noopener" target="_blank">De Grönas basinkomstmodell</a>. Tills den införs vill jag göra det lättare att kombinera förmåner med inkomster från arbete, företagande och stipendier.</p>
+<p>Ett exempel från forskarvärlden: samma person kan vara företagare, skriva en doktorsavhandling, få stipendier och emellanåt ha deltidsanställningar. Om inkomsterna ändå inte räcker att leva på gör de många inkomstkällorna det svårare att få stöd. Dagens system utgår från att den sökandes ärlighet ifrågasätts och kräver att man om och om igen bevisar att man är arbetslös. Det tvingar människor till passivitet och skapar hopplöshet.</p>
+<p>Att ständigt behöva bevisa sin arbetslöshet förstärker också bilden av sig själv som arbetslös, och det kan leda till utanförskap. Om bevisandet försvann skulle tjänsternas tid räcka till att hjälpa dem som verkligen behöver stöd. Basinkomst skulle avveckla inkomstfällorna och uppmuntra människor att ta emot arbete eller pröva på företagande.</p>
+<p>Innan vi har en basinkomst måste det alltid löna sig att ta emot även ett litet jobb. Ett skyddat belopp innebär att förmånen inte minskar redan från den första intjänade euron. Då straffar korta uppdrag och deltidsarbete inte den som tar emot dem. I utkomststödet är läget nu särskilt dåligt: sedan början av 2026 minskar varje intjänad euro stödet lika mycket, så att ett tillfälligt jobb inte lämnar något kvar i handen. För en arbetsgivare kan det å sin sida kännas som en risk att anställa en arbetslös, och ett kort uppdrag vore ett naturligt sätt att pröva hur arbetet fungerar. Det första uppdraget borde vara ett steg framåt och inte en ekonomisk risk.</p>
+<p class="stance__do"><b>Det här driver jag</b>Jag driver <a href="https://www.vihreat.fi/perustulo/" target="_blank" rel="noopener">De Grönas basinkomstmodell</a> (på finska). Tills den införs skulle jag återinföra skyddade belopp också i utkomststödet, så att tillfälliga jobb lönar sig och arbetsgivare och arbetssökande kan pröva att arbeta tillsammans med låg tröskel. Dessutom skulle jag göra det lättare att kombinera förmåner med inkomster från arbete, företagande och stipendier.</p>
 </div>
 </article>
 <article class="stance">
-<h3>Stöd som skadar miljön och vår <a href="https://onehealth.fi/" rel="noopener" target="_blank">gemensamma hälsa</a></h3>
+<h3>Offentliga tjänster för människor, inte för system</h3>
 <div class="prose">
-<p class="stance__claim">Skattepengar ska inte användas till att stödja verksamhet vars skador någon annan betalar för.</p>
-<p>Finland betalar stöd som skadar naturen och miljön <a href="https://www.hs.fi/alueet/art-2000012313670.html" rel="noopener" target="_blank">till ett värde av miljarder euro</a>. Enbart skattefriheten för träbränslen är nästa år värd 470 miljoner euro, mer än tre gånger så mycket som hela anslaget för miljö- och naturskydd. Sådana stöd snedvrider marknaden och skjuter över kostnaderna på kommande generationer.</p>
-<p>Ett exempel från jordbruket: en del av stöden till mjölkproduktionen betalas enligt produktionsmängden, så det lönar sig för gården att öka antalet djur. Fler djur betyder mer stallgödsel. Beroende på åkrarnas näringsstatus går det inte alltid att sprida all gödsel på de åkrar som lämpar sig bäst för det. Då måste man sprida den också på åkrar som lämpar sig dåligt, till exempel torvmarker. Torvåkrar packas lätt, och om grundvattenytan inte hålls tillräckligt hög frigörs stora mängder växthusgaser från dem och näringsämnen läcker ut i vattendragen.</p>
-<p>I finländska förhållanden anser jag att en viss mängd mjölkproduktion är förnuftig redan av försörjningsberedskapsskäl. Stödet till den måste ändå byggas upp så att det inte uppmuntrar till att öka antalet djur mer än åkrarna tål. Före mjölkproduktionen skulle jag försöka minska produktionen av gris- och broilerkött, eftersom den är förknippad med en större risk för djursjukdomar och sjukdomar som smittar människor samt med allvarliga problem för djurens välfärd.</p>
-<p>Stödet till pälsdjursuppfödning måste slopas, och pälsdjursuppfödning måste förbjudas med en skälig övergångstid. Bränslepriset skulle jag inte subventionera alls. Om stöd behövs skulle jag rikta det direkt till låginkomsttagare i en svår situation, till exempel till dem som har lång väg till jobbet. Då kan de själva bestämma om de använder stödet till bränsle eller till exempel till en bussbiljett.</p>
-<p class="stance__do"><b>Det här driver jag</b>Jag driver att skadliga stöd stegvis riktas om. Inom jordbruket ska stödet kopplas till produktens kvalitet i stället för till produktionsmängden, och när kvaliteten fastställs ska konsekvenserna för vår gemensamma hälsa och miljön beaktas. Jag stöder också att stallgödsel förädlas till återvunnen gödsel, så att den även blir en inkomstkälla för mjölkgårdarna.</p>
+<p class="stance__claim">Den offentliga sektorns effektivitet ska mätas med hur väl tjänsterna fungerar, inte med antalet anställda.</p>
+<p>Effektivitet betyder att de tjänster som behövs produceras med så liten insats som möjligt. Som användare av hälsovården upplever jag att man i dag ofta sköter systemet och inte patienten. När vårdkedjan går fel redan i början växer kostnaderna senare. En tjänst som fungerar är också billigare på lång sikt. För att hålla social- och hälsovårdskostnaderna i schack har man föreslagit att så kallad vård med liten nytta ska skäras bort. Att vården är verkningsfull är ett viktigt mål. Jag tvivlar ändå på att separat reglering av vilken vård som ska skäras bort skulle minska administrationen, och jag tror att den skulle belasta den offentliga sektorn ännu mer. Det är läkaren som ska bestämma vilken vård som passar patienten. Vid bedömningen av vårdbehov per telefon kan det finnas bara ett visst antal läkartider att dela ut per dag. När tiderna tar slut kan människor bli tvungna att söka sig till jouren.</p>
+<p class="stance__do"><b>Det här driver jag</b>Jag driver att läkaren beslutar om patientens vård, att tjänsterna planeras utifrån användarens perspektiv och att det utreds hur bedömningen av vårdbehov per telefon påverkar vårdens kvalitet och de totala kostnaderna, också hur dagliga kvoter för läkartider styr människor till jouren.</p>
 </div>
 </article>
+</div>
+</div>
+</section>
+<section class="mission mission--theme" id="teema-nuoret" aria-label="Barn, unga och utbildning">
+<div class="wrap">
+<p class="mission__k">3 · Barn, unga och utbildning</p>
+<p class="mission__h">Vi har ett uppdrag. Att ge de unga tron på framtiden <span>tillbaka.</span></p>
+</div>
+</section>
+<section class="band">
+<div class="wrap stack stack--lg">
+<div class="stancelist">
+<article class="stance">
+<h3>Kommande generationer ska inte betala för våra misstag</h3>
+<div class="prose">
+<p class="stance__claim">Notan för vår livsstil får inte skjutas över på de unga. De ungas tro på framtiden återvänder när vi tar itu med klimatförändringen och förlusten av biologisk mångfald nu, när kunnandet bär ända till arbetslivet, när den ekonomiska bördan fördelas jämnare mellan generationerna och när konsekvenserna av besluten för kommande generationer bedöms på förhand.</p>
+<p>Klimatförändringen, förlusten av biologisk mångfald och skadliga stöd skjuter över notan för de vuxnas livsstil på de unga och på dem som ännu inte är födda. Många unga tror inte att framtiden bär. Tanken att kostnaderna inte får lämnas åt kommande generationer har följt mig genom hela min karriär.</p>
+<p>Oron för framtiden är också ekonomisk. Förr räckte det att utbilda sig till ett bra yrke, men nu garanterar inte ens kunnande ett jobb, och den artificiella intelligensens inverkan på arbetslivet är ännu ett frågetecken. Dessutom betalar de unga för ett pensionssystem som inte behandlar generationerna rättvist.</p>
+<p>Jag stöder lagen om generationsansvar, som har undertecknats av 125 riksdagsledamöter från alla partier. Lagen räcker inte ensam, men den hjälper oss att se konsekvenserna av besluten. Att avveckla skadliga stöd börjar minska den börda som lämnas åt kommande generationer.</p>
+<p>Detsamma gäller arbetspensionerna. De betalas huvudsakligen med avgifter från dem som arbetar samma år, och varje generation betalar mer och får mindre än den föregående. Arbetspensionsavgiften inom den privata sektorn har stigit från cirka fyra procent av lönerna år 1963 till cirka 25 procent. Enligt material som min partikamrat Lauri Lavanti har sammanställt får de som är födda 1940 tillbaka <a href="https://lavanti.fi/fi/blog/97/tyoelakkeiden-rahoitus-indeksin-jaadytys/" target="_blank" rel="noopener">omkring 4,7 gånger</a> det de har betalat, medan de som är födda efter 1960 får mindre än det dubbla. Därför måste också de största arbetspensionerna som betalas ut delta i balanseringen av de offentliga finanserna. Garantipensioner, folkpensioner och arbetspensioner under 2 000 euro skulle jag lämna utanför besparingarna, och reformen ska i första hand avtalas på trepartsbasis. Om indexhöjningarna av pensionerna dämpas kan arbetspensionsavgifterna sänkas. Då kan beskattningen skärpas utan att det som blir kvar av lönen minskar, och pensionsbesparingarna stärker statsfinanserna.</p>
+<p>Varje besparing syns tyvärr i någons vardag. Därför räcker det inte med anpassning, utan vi behöver en riktning mot bättre tider. Att lova elände är ingen vision. Vi behöver en plan som bygger på forskad kunskap.</p>
+<p class="stance__do"><b>Det här driver jag</b>Jag driver en lag om generationsansvar, enligt vilken besluts konsekvenser för kommande generationer ska bedömas, och att de ekonomiska konsekvenserna av klimatförändringen och förlusten av biologisk mångfald utreds, så att bedömningarna blir tillförlitliga. Också den ekonomiska bördan måste fördelas jämnare mellan generationerna.</p>
+</div>
+</article>
+<article class="stance">
+<h3>Det går att hitta sin bransch senare också</h3>
+<div class="prose">
+<p class="stance__claim">Varje ung människa behöver en vuxen som ser möjligheterna i henne och en utbildningsväg där dörrarna inte stängs.</p>
+<p>I skolan sades det till mig att jag inte dög till något krävande. Lärarna i yrkesskolan såg en ung människa som sökte sin plats, inte ett problem. När jag arbetade som laborant föreslog min chef universitetsstudier, och jag började studera som 28-åring. I dag är jag docent i mikrobiologi, det vill säga en erfaren forskare och lärare som utsetts av universitetet, och jag leder min egen forskargrupp vid Helsingfors universitet. <a href="https://helenpartti.com/lintsarista-tuli-arvostettu-tutkija/" target="_blank" rel="noopener">Läs min historia</a> (på finska).</p>
+<p>I en ung människas liv spelar vuxna som tror på henne ofta en avgörande roll: lärare, tränare och ledare för fritidsaktiviteter. Yrkesutbildningen ska ge färdigheter både för arbetslivet och för fortsatta studier, och det ska vara möjligt att byta bransch och studera som vuxen även senare.</p>
+<p class="stance__do"><b>Det här driver jag</b>Jag driver att yrkesutbildningens kvalitet, uppskattning och närundervisning ökar, att det går smidigt att gå vidare från yrkesskolan till högskolan och att en vuxen kan utbilda sig på nytt utan att utkomsten bryts. Vi måste aktivt söka lösningar för att motverka mobbning.</p>
+</div>
+</article>
+<article class="stance">
+<h3>Att rädda grundforskningen</h3>
+<div class="prose">
+<p class="stance__claim">Forskningsfinansieringen är för liten, och den hopas hos dem som redan är etablerade. Finansieringen måste ökas och fördelas bredare, och risken med att skaffa finansiering får inte lämnas åt forskarna ensamma.</p>
+<p>Jag ställde upp i valet eftersom forskad kunskap inte hittar fram till besluten. Kunskap uppstår genom forskning, och nya lösningar föds ofta ur grundforskning vars nytta är svår att bedöma på förhand.</p>
+<p>Universitetens basfinansiering och den konkurrensutsatta nationella finansieringen är för liten. Det som finns hopas lätt hos dem som redan har etablerat sig. Doktorandpiloten förvärrade läget: finansieringen koncentrerades till några få områden, och vinnarna var stora, etablerade forskargrupper. Mångfald i forskningen kommer i dag främst från stiftelserna.</p>
+<p>Universiteten har lagt ut riskerna med att skaffa finansiering på forskarna. En forskare som arbetar med extern finansiering söker själv sin försörjning hos finansiärerna, och arbetet fortsätter bara om finansieringen ordnar sig. Forskaren bär alltså en företagares risker utan en företagares möjlighet till vinst. Den största bördan bärs av dem som saknar fast anställning eller arbetar med stipendium. Stipendieforskare blir dessutom ofta utan företagshälsovård och på många sätt i utkanten av universitetsgemenskapen, eftersom personalförvaltningen fokuserar på de anställda. Av egen erfarenhet vet jag att många av universitetets interna möjligheter helt i onödan begränsas till de anställda.</p>
+<p class="stance__do"><b>Det här driver jag</b>Jag driver att den konkurrensutsatta nationella finansieringen och universitetens basfinansiering stärks, så att universiteten kan tillsätta lediga tjänster på nytt i stället för att dra in dem och stödja en forskare som har fått egen finansiering, så att hon kan fortsätta och bygga upp sin grupp. Basfinansieringen är också viktig för att upprätthålla forskningsinfrastrukturen. Dessutom ska en överbryggande finansiering skapas, där universiteten bär en del av risken med att skaffa finansiering: när en finansiering tar slut innan nästa börjar kan forskaren och hennes grupp fortsätta arbetet. Stipendieforskarnas delaktighet i universitetsgemenskapen måste förbättras. En forskare som arbetar med stipendium ska ha samma rättigheter och möjligheter som den som är anställd, och de ska inte bero på varifrån finansieringen kommer. Att stödja forskning är också en investering i framtiden, så den ökade forskningsfinansieringen måste hållas fast vid över valperioderna. Finansieringen måste fördelas bredare till olika områden och även till forskare som ännu inte har etablerat sig, eftersom det främjar vetenskapens förnyelse.</p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<section class="band band--sand">
+<div class="wrap stack stack--lg">
+<div class="stancelist">
 <article class="stance">
 <h3>Markkina­vihreät</h3>
 <div class="prose">
